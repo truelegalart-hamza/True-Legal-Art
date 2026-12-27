@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "True legal art",
+    "description": "",
+    "home_page_url": "https://truelegalart.com",
+    "feed_url": "https://truelegalart.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "advocate hamza"
+    },
+    "items": [
+    ]
+}
