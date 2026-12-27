@@ -1,1 +1,3257 @@
-:root{--page-margin:6vw;--page-width:66rem;--entry-width:42rem;--navbar-height:4.4rem;--border-radius:3px;--baseline:0.28333rem;--gallery-gap:calc(var(--baseline) * 1.5);--body-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";--heading-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";--logo-font:var(--body-font);--menu-font:var(--body-font);--font-size:clamp(1.1rem, 1.1rem + (0.09999999999999987 * ((100vw - 20rem) / 70)), 1.2rem);--font-weight-normal:400;--font-weight-bold:600;--line-height:1.7;--letter-spacing:0em;--headings-weight:500;--headings-transform:none;--headings-style:normal;--headings-letter-spacing:0em;--headings-line-height:1.2;--hero-height:50vh;--feed-image-size:8rem;--white:#FFFFFF;--black:#17181E;--helper:#FFFFFF;--dark:#17181E;--gray:#57585a;--light:#CACBCF;--lighter:#F3F3F3;--page-bg:#FFFFFF;--color:#D73A42;--text-color:#17181E;--headings-color:#17181E;--link-color:#17181E;--link-color-hover:#D73A42;--nav-link-color:#17181E;--nav-link-color-hover:#17181E;--logo-color:#17181E;--highlight-color:#FFC700;--info-color:#67B1F3;--success-color:#00A563;--warning-color:#EE4E4E}@media all and (min-width:56.25em){:root{--navbar-height:6rem}}@media (prefers-color-scheme:dark){:root{--white:#FFFFFF;--black:#1e1e1e;--helper:#1e1e1e;--dark:#CECBCB;--gray:#9D9D9D;--light:#373737;--lighter:#1e1e1e;--page-bg:#181818;--color:#FFC074;--text-color:#BFBFBF;--headings-color:#EEEDED;--link-color:#EEEDED;--link-color-hover:#FFC074;--nav-link-color:rgba(255,255,255,1);--nav-link-color-hover:rgba(255,255,255,.7);--logo-color:#FFFFFF;--highlight-color:#F6DC90;--info-color:#5B9ED5;--success-color:#54A468;--warning-color:#FB6762}}*,:after,:before{-webkit-box-sizing:border-box;box-sizing:border-box;margin:0;padding:0}article,aside,footer,header,hgroup,main,nav,section{display:block}li{list-style:none}img{height:auto;max-width:100%;vertical-align:top}button,input,select,textarea{font:inherit}address{font-style:normal}::-moz-selection{background:var(--color);color:var(--white)}::selection{background:var(--color);color:var(--white)}:focus-visible{outline:2px solid var(--color)!important;outline-offset:2px}html{font-size:var(--font-size);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scroll-behavior:smooth}html.no-scroll{overflow:hidden;position:fixed}body{background:var(--page-bg);color:var(--text-color);font-family:var(--body-font);font-variation-settings:"wght" var(--font-weight-normal);letter-spacing:var(--letter-spacing);line-height:var(--line-height);-ms-scroll-chaining:none;overscroll-behavior:none}a{text-decoration:none}a{color:var(--link-color);-webkit-transition:all .24s ease-out;transition:all .24s ease-out}a:hover{color:var(--link-color-hover)}a:active{color:var(--link-color-hover)}a:focus{outline:0}.invert{color:var(--link-color-hover);-webkit-transition:all .24s ease-out;transition:all .24s ease-out}.invert:hover{color:var(--link-color)}.invert:active{color:var(--link-color)}.invert:focus{outline:0}dl,ol,p,ul{margin-top:calc(var(--baseline) * 4 + .25vw)}blockquote,figure,hr,pre,table{margin-top:calc(var(--baseline) * 6 + .5vw);margin-bottom:calc(var(--baseline) * 6 + .5vw)}h1,h2,h3,h4,h5,h6{color:var(--headings-color);font-family:var(--heading-font);font-variation-settings:"wght" var(--headings-weight);font-style:var(--headings-style);-ms-hyphens:manual;hyphens:manual;letter-spacing:var(--headings-letter-spacing);line-height:var(--headings-line-height);margin-top:calc(var(--baseline) * 6 + 1vw);text-transform:var(--headings-transform)}.h1,h1{font-size:clamp(1.5710900065rem, 1.5710900065rem + 1.424540906 * (100vw - 20rem) / 70, 2.9956309125rem);font-family:var(--heading-font)}.h2,h2{font-size:clamp(1.3808408252rem, 1.3808408252rem + .9332127447 * (100vw - 20rem) / 70, 2.3140535699rem)}.h3,h3{font-size:clamp(1.2136296308rem, 1.2136296308rem + .4621997101 * (100vw - 20rem) / 70, 1.6758293408rem)}.h4,h4{font-size:clamp(1.1377777785rem, 1.1377777785rem + .1567604947 * (100vw - 20rem) / 70, 1.2945382732rem)}.h5,h5{font-size:clamp(1.066666667rem, 1.066666667rem + .0711111115 * (100vw - 20rem) / 70, 1.1377777785rem)}.h6,h6{font-size:clamp(1rem, 1rem + 0 * (100vw - 20rem) / 70, 1rem)}h2+*,h3+*,h4+*,h5+*,h6+*{margin-top:calc(var(--baseline) * 2 + .25vw)}b,strong{font-variation-settings:"wght" var(--font-weight-bold)}blockquote{border-top:2px solid var(--dark);border-bottom:2px solid var(--dark);color:var(--headings-color);font-family:var(--heading-font);font-style:italic;font-variation-settings:"wght" var(--font-weight-bold);padding:calc(var(--baseline) * 6 + 1vw) 2rem;font-size:clamp(1.1377777785rem, 1.1377777785rem + .1567604947 * (100vw - 20rem) / 70, 1.2945382732rem)}blockquote>:first-child{margin-top:0}ol,ul{margin-left:3ch}ol>li,ul>li{list-style:inherit;padding:0 0 var(--baseline) 1ch}dl dt{font-variation-settings:"wght" var(--font-weight-bold)}pre{background-color:var(--lighter);font-size:.8239746086rem;padding:calc(var(--baseline) * 6);white-space:pre-wrap;word-wrap:break-word}pre>code{color:var(--text-color);display:inline-block;font-size:inherit;padding:0}code{background-color:var(--lighter);color:var(--color);font-size:.8239746086rem;font-family:Menlo,Monaco,Consolas,Courier New,monospace}table{border:1px solid var(--light);border-collapse:collapse;border-spacing:0;vertical-align:top;text-align:left;width:100%}@media all and (max-width:37.4375em){table{display:block;overflow-x:auto}}table th{font-variation-settings:"wght" var(--font-weight-bold);padding:calc(var(--baseline) * 2.5) calc(var(--baseline) * 4)}table td{border-top:1px solid var(--light);padding:calc(var(--baseline) * 2.5) calc(var(--baseline) * 4)}.table-striped tr:nth-child(2n){background:var(--lighter)}.table-bordered td,.table-bordered th{border:1px solid var(--light)}.table-title th{background:var(--lighter)}figcaption{clear:both;color:var(--gray);font-style:italic;font-size:.7241964329rem;padding:calc(var(--baseline) * 3) 0 0;text-align:center}kbd{background:var(--dark);border-radius:2px;color:var(--white);font-family:Menlo,Monaco,Consolas,Courier New,monospace;font-size:.8789062495rem;padding:calc(var(--baseline) * .5) calc(var(--baseline) * 1.5)}sub,sup{font-size:65%}small{font-size:.8789062495rem}.separator,hr{background:0 0;border:none;height:auto;line-height:1;max-width:none;text-align:center}.separator::before,hr::before{content:"•••";color:var(--dark);font-size:1rem;font-variation-settings:"wght" var(--font-weight-bold);letter-spacing:1.1377777785rem;padding-left:1.1377777785rem}.separator--dot::before{content:"•";color:var(--dark);font-size:1rem;font-variation-settings:"wght" var(--font-weight-bold);letter-spacing:1.1377777785rem;padding-left:1.1377777785rem}.separator--long-line{position:relative}.separator--long-line::before{content:"";height:1rem}.separator--long-line::after{border-top:1px solid var(--light);content:"";height:1px;position:absolute;width:100%;top:50%;left:0}.btn,[type=button],[type=submit],button{align-items:center;background:0 0;border:1px solid var(--dark);border-radius:calc(var(--border-radius) * 10);color:var(--dark);cursor:pointer;display:inline-flex;font-family:var(--menu-font);font-size:.8239746086rem;font-variation-settings:"wght" var(--font-weight-bold);overflow:hidden;padding:calc(var(--baseline) * 2) calc(var(--baseline) * 4);text-align:center;-webkit-transition:all .24s ease-out;transition:all .24s ease-out;vertical-align:middle;will-change:transform}@media all and (max-width:19.9375em){.btn,[type=button],[type=submit],button{width:100%}}.btn:active,.btn:focus,.btn:hover,[type=button]:active,[type=button]:focus,[type=button]:hover,[type=submit]:active,[type=submit]:focus,[type=submit]:hover,button:active,button:focus,button:hover{background-color:var(--dark);color:var(--helper)}.btn--icon{gap:.3rem;justify-content:center}.btn--icon svg{stroke:currentColor}@media all and (min-width:20em){.btn+.btn,.btn+[type=button],.btn+[type=submit],.btn+button,[type=button]+.btn,[type=button]+[type=button],[type=button]+[type=submit],[type=button]+button,[type=submit]+.btn,[type=submit]+[type=button],[type=submit]+[type=submit],[type=submit]+button,button+.btn,button+[type=button],button+[type=submit],button+button{margin-left:calc(var(--baseline) * 2)}}@media all and (max-width:37.4375em){.btn+.btn,.btn+[type=button],.btn+[type=submit],.btn+button,[type=button]+.btn,[type=button]+[type=button],[type=button]+[type=submit],[type=button]+button,[type=submit]+.btn,[type=submit]+[type=button],[type=submit]+[type=submit],[type=submit]+button,button+.btn,button+[type=button],button+[type=submit],button+button{margin-bottom:calc(var(--baseline) * 2)}}.btn:disabled,.btn[disabled],[disabled][type=button],[disabled][type=submit],[type=button]:disabled,[type=submit]:disabled,button:disabled,button[disabled]{background-color:var(--light);border-color:var(--light);color:var(--gray);cursor:not-allowed;pointer-events:none}[type=button],[type=submit],button{-webkit-appearance:none;-moz-appearance:none}::-webkit-search-cancel-button{-webkit-appearance:none}fieldset{border:1px solid var(--light);margin:calc(var(--baseline) * 6 + 1vw) 0 0;padding:calc(var(--baseline) * 6)}fieldset>legend{margin-left:-1rem;padding:0 1rem}legend{font-variation-settings:"wght" 500;padding:0}label{font-variation-settings:"wght" 500;margin:0 calc(var(--baseline) * 4) calc(var(--baseline) * 3) 0}[type=email],[type=number],[type=search],[type=tel],[type=text],[type=url],select,textarea{background-color:var(--page-bg);border:none;border:1px solid var(--light);color:var(--text-color);font-size:1rem;outline:0;padding:calc(var(--baseline) * 1.2) calc(var(--baseline) * 3);vertical-align:middle;width:100%;-webkit-appearance:none;-moz-appearance:none}@media all and (min-width:37.5em){[type=email],[type=number],[type=search],[type=tel],[type=text],[type=url],select,textarea{width:auto}}[type=email]:focus,[type=number]:focus,[type=search]:focus,[type=tel]:focus,[type=text]:focus,[type=url]:focus,select:focus,textarea:focus{border-color:var(--dark)}input[type=checkbox],input[type=radio]{opacity:0;position:absolute}input[type=checkbox]+label,input[type=radio]+label{position:relative;margin-left:-1px;cursor:pointer;padding:0}input[type=checkbox]+label:before,input[type=radio]+label:before{background-color:var(--white);border:1px solid var(--light);border-radius:2px;content:"";display:inline-block;height:calc(var(--baseline) * 5);line-height:calc(var(--baseline) * 5);margin-right:calc(var(--baseline) * 4);vertical-align:middle;text-align:center;width:calc(var(--baseline) * 5)}input[type=checkbox]:checked+label:before,input[type=radio]:checked+label:before{content:"";background-image:url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 8'%3e%3cpolygon points='9.53 0 4.4 5.09 1.47 2.18 0 3.64 2.93 6.54 4.4 8 5.87 6.54 11 1.46 9.53 0' fill='%23d73a42'/%3e%3c/svg%3e");background-repeat:no-repeat;background-size:11px 8px;background-position:50% 50%}input[type=radio]+label:before{border-radius:50%}input[type=radio]:checked+label:before{background-image:url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3ccircle cx='4' cy='4' r='4' fill='%23d73a42'/%3e%3c/svg%3e")}[type=file]{margin-bottom:calc(var(--baseline) * 6);width:100%}select{max-width:100%;width:auto;position:relative}select:not([multiple]){background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6"><polygon points="3 6 3 6 0 0 6 0 3 6" fill="%238a8b8c"/></svg>') no-repeat 90% 50%;background-size:8px;padding-right:calc(var(--baseline) * 12)}select[multiple]{border:1px solid var(--light);padding:calc(var(--baseline) * 6);width:100%}select[multiple]:hover{border-color:var(--light)}select[multiple]:focus{border-color:var(--dark)}select[multiple]:disabled{background-color:var(--light);cursor:not-allowed}select[multiple]:disabled:hover{border-color:var(--light)}textarea{display:block;overflow:auto;resize:vertical;max-width:100%}.top{align-items:center;display:flex;height:var(--navbar-height);position:relative;padding:0 var(--page-margin);-webkit-transition:background .5s ease;transition:background .5s ease;width:100%;z-index:2}@media all and (min-width:56.25em){.top{justify-content:space-between;height:var(--navbar-height)}}.top.sticky{background:var(--page-bg);position:sticky;top:-100px;-webkit-animation:slideDown .5s cubic-bezier(.17,.67,0,1) forwards;animation:slideDown .5s cubic-bezier(.17,.67,0,1) forwards}@-webkit-keyframes slideDown{from{opacity:0;top:-100px}to{opacity:1;top:0}}@keyframes slideDown{from{opacity:0;top:-100px}to{opacity:1;top:0}}.logo{color:var(--logo-color)!important;font-size:1.2136296308rem;font-family:var(--logo-font);font-variation-settings:"wght" var(--font-weight-bold);margin-right:auto;order:1}.logo>img{height:var(--navbar-height);-o-object-fit:contain;object-fit:contain;padding:calc(var(--baseline) * 2) 0;width:auto}.search{order:2}@media all and (min-width:56.25em){.search{order:3}}.search__btn{border-color:var(--light);margin:0;height:2.2rem;padding:0;width:2.2rem}@media all and (min-width:56.25em){.search__btn{margin-left:2rem}}.search__btn:focus,.search__btn:hover{border-color:var(--dark)}.search__form{display:flex;justify-content:space-between;width:100%}.search__form button{width:auto;flex-shrink:0}.search__input{background:0 0;border:none;border-bottom:1px solid var(--dark);display:block;font-family:var(--heading-font);padding:0;width:90%}.search__input:focus-visible{outline:0!important}.search__overlay{background-color:var(--page-bg);-webkit-box-shadow:0 3px 30px rgba(0,0,0,.05);box-shadow:0 3px 30px rgba(0,0,0,.05);left:0;opacity:0;position:fixed;-webkit-transition:all .24s ease-out;transition:all .24s ease-out;top:0;visibility:hidden;width:100%;z-index:2005}.search__overlay-inner{-webkit-animation:slideininput .24s 1s forwards;animation:slideininput .24s 1s forwards;align-items:center;display:flex;height:calc(var(--navbar-height) * 3);justify-content:space-between;padding:0 var(--page-margin);opacity:0;scale:0.9}@-webkit-keyframes slideininput{60%{opacity:0;scale:0.9}100%{opacity:1;scale:1}}@keyframes slideininput{60%{opacity:0;scale:0.9}100%{opacity:1;scale:1}}.search__overlay.expanded{-webkit-transform:translate(0,0);transform:translate(0,0);opacity:1;display:block;visibility:visible}.navbar{order:3}.navbar .navbar__menu{display:flex;flex-wrap:wrap;list-style:none;margin:0;padding:0}@media all and (max-width:56.1875em){.navbar .navbar__menu{display:none}}.navbar .navbar__menu li{font-family:var(--menu-font);display:block;font-size:.8789062495rem;line-height:var(--line-height);font-variation-settings:"wght" 500;padding:0;position:relative;width:auto}.navbar .navbar__menu li a,.navbar .navbar__menu li span[aria-haspopup=true]{color:var(--nav-link-color);display:block;padding:0 .6rem;-webkit-transition:all .24s ease-out;transition:all .24s ease-out}.navbar .navbar__menu li a:active,.navbar .navbar__menu li a:focus,.navbar .navbar__menu li a:hover,.navbar .navbar__menu li span[aria-haspopup=true]:active,.navbar .navbar__menu li span[aria-haspopup=true]:focus,.navbar .navbar__menu li span[aria-haspopup=true]:hover{color:var(--nav-link-color-hover)}.navbar .navbar__menu li span{color:var(--nav-link-color);cursor:default;display:block;padding:0 .6rem}.navbar .navbar__menu>li:hover>a,.navbar .navbar__menu>li:hover>span[aria-haspopup=true]{color:var(--nav-link-color-hover)}.navbar .has-submenu:active>.navbar__submenu,.navbar .has-submenu:focus>.navbar__submenu,.navbar .has-submenu:hover>.navbar__submenu{left:0;opacity:1;-webkit-transform:scale(1);transform:scale(1);visibility:visible;margin-top:.8rem}.navbar .has-submenu:active>.navbar__submenu:before,.navbar .has-submenu:focus>.navbar__submenu:before,.navbar .has-submenu:hover>.navbar__submenu:before{content:"";height:1rem;left:0;position:absolute;width:100%;top:-1rem}.navbar .has-submenu:active>.navbar__submenu.is-right-submenu,.navbar .has-submenu:focus>.navbar__submenu.is-right-submenu,.navbar .has-submenu:hover>.navbar__submenu.is-right-submenu{left:auto;right:0;-webkit-transform-origin:right top;transform-origin:right top}.navbar .has-submenu .has-submenu:active>.navbar__submenu,.navbar .has-submenu .has-submenu:focus>.navbar__submenu,.navbar .has-submenu .has-submenu:hover>.navbar__submenu{top:0;margin-top:0}.navbar .has-submenu .has-submenu:active>.navbar__submenu.is-right-submenu,.navbar .has-submenu .has-submenu:focus>.navbar__submenu.is-right-submenu,.navbar .has-submenu .has-submenu:hover>.navbar__submenu.is-right-submenu{top:0;margin-top:0}.navbar .navbar__submenu{background:var(--lighter);border-radius:calc(var(--border-radius) * 4);left:-9999px;list-style-type:none;margin:0;padding:1rem .85rem;position:absolute;visibility:hidden;white-space:nowrap;z-index:1;opacity:0;-webkit-transform:scale(.8);transform:scale(.8);-webkit-transform-origin:0 top;transform-origin:0 top;-webkit-transition:opacity .15s,-webkit-transform .3s cubic-bezier(.275, 1.375, .8, 1);transition:opacity .15s,-webkit-transform .3s cubic-bezier(.275, 1.375, .8, 1);transition:opacity .15s,transform .3s cubic-bezier(.275, 1.375, .8, 1);transition:opacity .15s,transform .3s cubic-bezier(.275, 1.375, .8, 1),-webkit-transform .3s cubic-bezier(.275, 1.375, .8, 1)}.navbar .navbar__submenu__submenu{z-index:2}.navbar .navbar__submenu li{line-height:1.5;font-size:.8789062495rem}.navbar .navbar__submenu li a,.navbar .navbar__submenu li span[aria-haspopup=true]{border-radius:calc(var(--border-radius) * 3);color:var(--nav-link-color-hover);padding:.5rem 1rem;-webkit-transition:all .24s ease;transition:all .24s ease}.navbar .navbar__submenu li a:active,.navbar .navbar__submenu li a:focus,.navbar .navbar__submenu li a:hover,.navbar .navbar__submenu li span[aria-haspopup=true]:active,.navbar .navbar__submenu li span[aria-haspopup=true]:focus,.navbar .navbar__submenu li span[aria-haspopup=true]:hover{background:var(--page-bg);color:var(--nav-link-color)}.navbar .navbar__submenu li span{color:var(--nav-link-color-hover)!important;padding:.5rem 1rem}.navbar .navbar__submenu li:hover>a,.navbar .navbar__submenu li:hover>span[aria-haspopup=true]{color:var(--nav-link-color)}.navbar .navbar__toggle{background:var(--black);-webkit-box-shadow:none;box-shadow:none;border:none;cursor:pointer;display:block;line-height:1;margin:0;overflow:visible;padding:0;position:relative;right:0;margin-left:.75rem;text-transform:none;z-index:2004;height:3.2rem;padding:0;width:3.2rem}@media all and (min-width:56.25em){.navbar .navbar__toggle{display:none}}.navbar .navbar__toggle:focus,.navbar .navbar__toggle:hover{-webkit-box-shadow:none;box-shadow:none;outline:0;-webkit-transform:none;transform:none}.navbar .navbar__toggle-box{width:20px;height:14px;display:inline-block;position:relative}.navbar .navbar__toggle-inner{display:block;top:50%;text-indent:-9999999em}.navbar .navbar__toggle-inner::before{content:"";display:block;top:-5px}.navbar .navbar__toggle-inner::after{content:"";display:block;bottom:-5px}.navbar .navbar__toggle-inner,.navbar .navbar__toggle-inner::after,.navbar .navbar__toggle-inner::before{width:20px;height:1px;background-color:var(--white);position:absolute;-webkit-transition:opacity .14s ease-out,-webkit-transform;transition:opacity .14s ease-out,-webkit-transform;transition:transform,opacity .14s ease-out;transition:transform,opacity .14s ease-out,-webkit-transform}.navbar .navbar__toggle-inner{-webkit-transition-duration:75ms;transition-duration:75ms;-webkit-transition-timing-function:cubic-bezier(0.55,0.055,0.675,0.19);transition-timing-function:cubic-bezier(0.55,0.055,0.675,0.19)}.navbar .navbar__toggle-inner::before{-webkit-transition:top 75ms ease .12s,opacity 75ms ease;transition:top 75ms ease .12s,opacity 75ms ease}.navbar .navbar__toggle-inner::after{-webkit-transition:bottom 75ms ease .12s,-webkit-transform 75ms cubic-bezier(.55, .055, .675, .19);transition:bottom 75ms ease .12s,-webkit-transform 75ms cubic-bezier(.55, .055, .675, .19);transition:bottom 75ms ease .12s,transform 75ms cubic-bezier(.55, .055, .675, .19);transition:bottom 75ms ease .12s,transform 75ms cubic-bezier(.55, .055, .675, .19),-webkit-transform 75ms cubic-bezier(.55, .055, .675, .19)}.navbar .navbar__toggle.is-active .navbar__toggle-inner{-webkit-transform:rotate(45deg);transform:rotate(45deg);-webkit-transition-delay:0.12s;transition-delay:0.12s;-webkit-transition-timing-function:cubic-bezier(0.215,0.61,0.355,1);transition-timing-function:cubic-bezier(0.215,0.61,0.355,1)}.navbar .navbar__toggle.is-active .navbar__toggle-inner::before{top:0;opacity:0;-webkit-transition:top 75ms ease,opacity 75ms ease .12s;transition:top 75ms ease,opacity 75ms ease .12s}.navbar .navbar__toggle.is-active .navbar__toggle-inner::after{bottom:0;-webkit-transform:rotate(-90deg);transform:rotate(-90deg);-webkit-transition:bottom 75ms ease,-webkit-transform 75ms cubic-bezier(.215, .61, .355, 1) .12s;transition:bottom 75ms ease,-webkit-transform 75ms cubic-bezier(.215, .61, .355, 1) .12s;transition:bottom 75ms ease,transform 75ms cubic-bezier(.215, .61, .355, 1) .12s;transition:bottom 75ms ease,transform 75ms cubic-bezier(.215, .61, .355, 1) .12s,-webkit-transform 75ms cubic-bezier(.215, .61, .355, 1) .12s}.navbar_mobile_overlay{background:var(--page-bg);height:calc(100vh - 4.4rem);left:0;opacity:1;overflow:auto;pointer-events:auto;position:fixed;top:4.4rem;-webkit-transition:all .3s cubic-bezier(0, 0, .3, 1);transition:all .3s cubic-bezier(0, 0, .3, 1);width:100%;z-index:1001}.navbar_mobile_overlay.is-hidden{opacity:0;pointer-events:none}.navbar_mobile_overlay .navbar__menu{margin:24px}.navbar_mobile_overlay .navbar__menu li{list-style:none;margin:0;padding:0;text-align:center}.navbar_mobile_overlay .navbar__menu li a,.navbar_mobile_overlay .navbar__menu li span{color:var(--dark);display:block;padding:calc(var(--baseline) * 2);position:relative}.navbar_mobile_overlay .navbar__menu li a:active,.navbar_mobile_overlay .navbar__menu li a:focus,.navbar_mobile_overlay .navbar__menu li a:hover,.navbar_mobile_overlay .navbar__menu li span:active,.navbar_mobile_overlay .navbar__menu li span:focus,.navbar_mobile_overlay .navbar__menu li span:hover{color:var(--dark)}.navbar_mobile_overlay .navbar__menu li a[aria-haspopup=true]::after,.navbar_mobile_overlay .navbar__menu li span[aria-haspopup=true]::after{content:"";width:0;height:0;border-style:solid;border-width:5px 5px 0 5px;border-color:currentColor transparent transparent transparent;left:calc(var(--baseline) * 2);top:15px;position:relative}.navbar_mobile_overlay .navbar__submenu{margin:0;padding:0;visibility:hidden}.navbar_mobile_overlay .navbar__submenu[aria-hidden=false]{visibility:visible}.navbar_mobile_overlay .navbar__submenu_wrapper{height:0;opacity:0;overflow:hidden;-webkit-transition:all .3s cubic-bezier(.275, 1.375, .8, 1);transition:all .3s cubic-bezier(.275, 1.375, .8, 1)}.navbar_mobile_overlay .navbar__submenu_wrapper.is-active{height:auto;opacity:1}.navbar_mobile_sidebar{background:var(--page-bg);-webkit-box-shadow:0 0 5px rgba(0,0,0,.25);box-shadow:0 0 5px rgba(0,0,0,.25);height:100vh;left:0;max-width:400px;overflow:auto;position:fixed;top:0;-webkit-transition:all .3s cubic-bezier(0, 0, .3, 1);transition:all .3s cubic-bezier(0, 0, .3, 1);width:80%;z-index:1001}.navbar_mobile_sidebar.is-hidden{left:-400px}.navbar_mobile_sidebar .navbar__menu{margin:24px}.navbar_mobile_sidebar .navbar__menu li{font-family:var(--menu-font);font-size:16px;list-style:none;line-height:1.3;margin:0;padding:0}.navbar_mobile_sidebar .navbar__menu li .is-separator,.navbar_mobile_sidebar .navbar__menu li a{color:var(--dark);display:block;padding:10px 20px 10px 0;position:relative}.navbar_mobile_sidebar .navbar__menu li .is-separator:active,.navbar_mobile_sidebar .navbar__menu li .is-separator:focus,.navbar_mobile_sidebar .navbar__menu li .is-separator:hover,.navbar_mobile_sidebar .navbar__menu li a:active,.navbar_mobile_sidebar .navbar__menu li a:focus,.navbar_mobile_sidebar .navbar__menu li a:hover{color:var(--dark)}.navbar_mobile_sidebar .navbar__menu li .is-separator[aria-haspopup=true]::after,.navbar_mobile_sidebar .navbar__menu li a[aria-haspopup=true]::after{content:"";width:0;height:0;border-style:solid;border-width:5px 5px 0 5px;border-color:currentColor transparent transparent transparent;right:0;top:18px;position:absolute}.navbar_mobile_sidebar .navbar__submenu{margin:0 0 0 24px;padding:0;visibility:hidden}.navbar_mobile_sidebar .navbar__submenu[aria-hidden=false]{visibility:visible}.navbar_mobile_sidebar .navbar__submenu_wrapper{height:0;opacity:0;overflow:hidden;-webkit-transition:all .3s cubic-bezier(.275, 1.375, .8, 1);transition:all .3s cubic-bezier(.275, 1.375, .8, 1)}.navbar_mobile_sidebar .navbar__submenu_wrapper.is-active{height:auto;opacity:1}.navbar_mobile_sidebar__overlay{background:rgba(0,0,0,.5);height:100%;opacity:1;pointer-events:auto;position:fixed;top:0;-webkit-transition:all .3s cubic-bezier(0, 0, .3, 1);transition:all .3s cubic-bezier(0, 0, .3, 1);width:100%;z-index:10}.navbar_mobile_sidebar__overlay.is-hidden{opacity:0;pointer-events:none}.wrapper{-webkit-box-sizing:content-box;box-sizing:content-box;max-width:var(--page-width);margin-left:auto;margin-right:auto;padding-left:var(--page-margin);padding-right:var(--page-margin)}.entry-wrapper{-webkit-box-sizing:content-box;box-sizing:content-box;max-width:var(--entry-width);margin-left:auto;margin-right:auto;padding-left:var(--page-margin);padding-right:var(--page-margin)}.hero{position:relative;z-index:1}.hero--noimage::after{background:var(--dark);content:"";display:block;height:1px;bottom:0;width:calc(100% - var(--page-margin) * 2);z-index:-1;max-width:var(--page-width);position:absolute;left:50%;-webkit-transform:translate(-50%,0);transform:translate(-50%,0)}.hero__content{padding-bottom:calc(var(--baseline) * 6 + 1.5vw)}.hero__content h1>sup{font-size:1.066666667rem;vertical-align:top}.hero__content--centered{text-align:center}.hero__content--centered .content__meta{justify-content:center}.hero__cta{margin-top:calc(var(--baseline) * 6)}.hero__image{margin:0 var(--page-margin)}.hero__image-wrapper{position:relative;background:var(--lighter);border-radius:calc(var(--border-radius) * 4)}@media all and (min-width:56.25em){.hero__image-wrapper{height:var(--hero-height)}}.hero__image-wrapper img{border-radius:inherit;display:block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}@media all and (min-width:56.25em){.hero__image-wrapper img{height:var(--hero-height)}}.hero__image>figcaption{background:var(--page-bg)}@media all and (min-width:56.25em){.hero__image>figcaption{text-align:right}}.feed__item{display:flex;flex-wrap:wrap;gap:calc(2rem + 2vw);margin-top:calc(var(--baseline) * 12 + 2vw)}@media all and (min-width:37.5em){.feed__item{flex-wrap:nowrap}}.feed__item--centered{justify-content:center}.feed__content{max-width:var(--entry-width)}.feed__image{background:var(--lighter);border-radius:calc(var(--border-radius) * 4);flex-shrink:0;height:100%;margin:0;width:100%}@media all and (min-width:37.5em){.feed__image{height:calc(var(--feed-image-size) + 4vw);width:calc(var(--feed-image-size) + 4vw)}}.feed__image>img{border-radius:inherit;display:inline-block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}.feed__image--wide{max-width:var(--page-width)}.feed__meta{align-items:center;color:var(--gray);display:flex;font-size:.8239746086rem;gap:.8rem;margin-bottom:calc(var(--baseline) * 3)}.feed__author{font-family:var(--menu-font);font-variation-settings:"wght" var(--font-weight-bold);text-decoration:none}.feed__author-thumb{border-radius:50%;height:1.7rem;margin-right:-.2rem;width:1.7rem}.feed__date{color:var(--gray);font-style:italic}.feed__author+.feed__date::before{content:"";background:var(--light);display:inline-block;height:1px;margin-right:4px;width:1rem;vertical-align:middle}.feed__readmore{margin-top:calc(var(--baseline) * 4 + .25vw)}.feed__title{margin-top:0}.feed--grid{margin:0}@media all and (min-width:37.5em){.feed--grid{display:grid;grid-template-columns:100%;gap:0 3rem}}@media all and (min-width:56.25em){.feed--grid{grid-template-columns:repeat(2,1fr)}}.feed--grid h2{margin-top:0}.feed--grid sup{font-size:1.066666667rem;vertical-align:top}.feed--grid li{align-items:center;list-style:none;gap:2rem;padding:0}.content{overflow:hidden}.content__meta{margin-top:calc(var(--baseline) * 4 + .25vw);margin-bottom:0}.content__meta--centered{justify-content:center}.content__entry{margin-top:calc(var(--baseline) * 6 + 1.5vw);overflow-wrap:break-word}.content__entry>:first-child{margin-top:0}.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a){color:var(--link-color-hover);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.2em;-webkit-text-decoration-skip:ink;text-decoration-skip-ink:auto}.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):active,.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):focus,.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):hover{color:var(--link-color)}.content__entry--nospace{margin-top:0}.content__avatar-thumbs{border-radius:50%;height:4.5rem;width:4.5rem}.content__footer{margin-top:calc(var(--baseline) * 9 + 1vw)}.content__updated{color:var(--gray);font-size:.8789062495rem;font-style:italic}.content__actions{align-items:baseline;display:flex;flex-basis:auto;gap:2rem;justify-content:space-between;margin-top:calc(var(--baseline) * 4 + .25vw);position:relative}.content__share{flex-shrink:0}.content__share-button{border-color:var(--light)}.content__share-popup{background:var(--lighter);border-radius:calc(var(--border-radius) * 4);bottom:140%;display:none;padding:1rem .85rem;position:absolute;right:0;text-align:left;z-index:1}.content__share-popup.is-visible{-webkit-animation:share-popup .48s cubic-bezier(.17,.67,.6,1.34) backwards;animation:share-popup .48s cubic-bezier(.17,.67,.6,1.34) backwards;display:block}@-webkit-keyframes share-popup{from{-webkit-transform:scale(.9);transform:scale(.9)}to{-webkit-transform:scale(1);transform:scale(1)}}@keyframes share-popup{from{-webkit-transform:scale(.9);transform:scale(.9)}to{-webkit-transform:scale(1);transform:scale(1)}}.content__share-popup>a{border-radius:calc(var(--border-radius) * 3);color:var(--text-color);display:block;font-family:var(--menu-font);font-size:.8239746086rem;padding:.4rem .8rem}.content__share-popup>a:hover{background:var(--page-bg);color:var(--text-color);text-decoration:none}.content__share-popup>a>svg{fill:var(--text-color);display:inline-block;height:.9rem;margin-right:.5666666667rem;pointer-events:none;vertical-align:middle;width:.9rem}.content__tag{margin:0;font-family:var(--menu-font);font-size:.8239746086rem}.content__tag>li{display:inline-flex;margin:.3rem .3rem .3rem 0;padding:0}.content__tag>li>a{border:1px solid var(--light);border-radius:calc(var(--border-radius) * 10);color:var(--dark);font-size:.7241964329rem;font-variation-settings:"wght" var(--font-weight-normal);padding:calc(var(--baseline) * 1) calc(var(--baseline) * 2.5)}.content__tag>li>a:hover{border-color:var(--dark)}.content__bio{display:flex;margin:calc(var(--baseline) * 12 + 1vw) 0}@media all and (min-width:37.5em){.content__bio{align-items:center}}@media all and (min-width:37.5em){.content__bio::before{content:"";border-top:1px solid var(--light);height:1px;margin-right:2rem;width:30%}}.bio__avatar{border-radius:50%;flex-shrink:0;height:2.5rem;margin-right:1.2rem;width:2.5rem}@media all and (min-width:37.5em){.bio__avatar{height:4rem;margin-right:2rem;width:4rem}}.bio__name{margin:0}.bio__desc{font-family:var(--body-font);font-size:.8789062495rem;line-height:1.5}.bio__desc>:first-child{margin-top:calc(var(--baseline) * 2)}.bio__desc a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.2em;-webkit-text-decoration-skip:ink;text-decoration-skip-ink:auto}.bio__desc a{color:var(--link-color-hover);-webkit-transition:all .24s ease-out;transition:all .24s ease-out}.bio__desc a:hover{color:var(--link-color)}.bio__desc a:active{color:var(--link-color)}.bio__desc a:focus{outline:0}.content__nav{margin-top:calc(var(--baseline) * 16 + 1vw)}.content__nav-inner{border-top:1px solid var(--dark);border-bottom:1px solid var(--dark);padding:calc(var(--baseline) * 16) 0}@media all and (min-width:37.5em){.content__nav-inner{display:flex;gap:1rem;justify-content:space-between}}@media all and (min-width:56.25em){.content__nav-inner{gap:2rem}}@media all and (max-width:37.4375em){.content__nav-prev+.content__nav-next{margin-top:calc(var(--baseline) * 6 + 1vw)}}@media all and (min-width:37.5em){.content__nav-next{margin-left:auto;text-align:right}}.content__nav-link{font-family:var(--heading-font);font-variation-settings:"wght" var(--font-weight-bold);font-style:italic;height:100%;line-height:1.5;display:flex;gap:1rem;justify-content:space-between;align-items:center}@media all and (min-width:37.5em){.content__nav-link{gap:2rem}}.content__nav-link>div{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}@media all and (min-width:56.25em){.content__nav-link>div{-webkit-line-clamp:4}}.content__nav-link span{color:var(--gray);display:block;font-size:.7724761953rem;font-family:var(--menu-font);font-style:normal;font-variation-settings:"wght" var(--font-weight-normal);margin-bottom:var(--baseline)}.content__nav-image{flex:1 0 4rem;margin:0;height:4rem}@media all and (min-width:37.5em) and (max-width:56.1875em){.content__nav-image{flex-basis:6rem;height:6rem}}@media all and (min-width:56.25em){.content__nav-image{flex-basis:8rem;height:8rem}}.content__nav-image>img{border-radius:calc(var(--border-radius) * 4);display:block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}.content__related{background:var(--lighter);margin-top:calc(var(--baseline) * 16 + 1vw);padding:calc(var(--baseline) * 12 + 3vw) 0}.related__title{margin-top:0}.content__comments{margin-top:calc(var(--baseline) * 9);overflow:hidden}.post__image:not(.post__image--wide):not(.post__image--full){display:inline-block;margin-bottom:calc(var(--baseline) * 2 + .25vw)}.post__image a,.post__image img{border-radius:calc(var(--border-radius) * 4);display:inline-block}.post__image>figcaption{background-color:var(--page-bg)}.post__image--left{float:left;margin-right:2rem;max-width:50%}.post__image--right{float:right;margin-left:2rem;max-width:50%}.post__image--center{display:block;margin-left:auto;margin-right:auto;text-align:center}.post__image--wide{display:block}@media all and (min-width:56.25em){.post__image--wide{margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:0 var(--page-margin);text-align:center}.post__image--wide a,.post__image--wide img{display:block;height:auto;margin:auto;max-width:var(--page-width);width:100%}}.post__image--full{background-color:var(--lighter);display:block;margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);text-align:center}.post__image--full a,.post__image--full img{border-radius:0;display:block;height:auto;width:100%}.post__iframe,.post__video{display:block;margin-top:calc(var(--baseline) * 6 + .5vw);margin-bottom:calc(var(--baseline) * 6 + .5vw);overflow:hidden;padding:0;position:relative;width:100%}.post__iframe::before,.post__video::before{display:block;content:"";padding-top:var(--embed-aspect-ratio)}.post__iframe iframe[height*="%"][width*="%"],.post__iframe iframe[height]:not([height*="%"])[width]:not([width*="%"]),.post__iframe video[height*="%"][width*="%"],.post__iframe video[height]:not([height*="%"])[width]:not([width*="%"]),.post__video iframe[height*="%"][width*="%"],.post__video iframe[height]:not([height*="%"])[width]:not([width*="%"]),.post__video video[height*="%"][width*="%"],.post__video video[height]:not([height*="%"])[width]:not([width*="%"]){border:none;height:100%;left:0;position:absolute;top:0;bottom:0;width:100%}.post__iframe:has(iframe:not([height]))::before,.post__iframe:has(iframe:not([width]))::before,.post__iframe:has(video:not([height]))::before,.post__iframe:has(video:not([width]))::before,.post__video:has(iframe:not([height]))::before,.post__video:has(iframe:not([width]))::before,.post__video:has(video:not([height]))::before,.post__video:has(video:not([width]))::before{display:none}.post__toc{margin-top:calc(var(--baseline) * 6 + .5vw)}.post__toc h3{border-bottom:1px solid var(--dark);font-size:1rem;margin:0;padding-bottom:calc(var(--baseline) * 2 + .25vw)}.post__toc ul{counter-reset:item;list-style:decimal;margin:calc(var(--baseline) * 3 + .25vw) 0 0 3ch}.post__toc ul li{counter-increment:item;padding:0}.post__toc ul ul{margin-top:0}.post__toc ul ul li{display:block}.post__toc ul ul li:before{content:counters(item, ".") ". ";margin-left:-3ch}.banner{text-align:center}.banner--after-content{margin-top:calc(var(--baseline) * 9 + 1vw)}.page__desc a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.2em;-webkit-text-decoration-skip:ink;text-decoration-skip-ink:auto}@media all and (min-width:37.5em){.page--author__wrapper{display:flex;gap:2rem}}@media all and (min-width:56.25em){.page--author__wrapper{gap:3rem}}.page--author__avatar{border-radius:50%;height:calc(var(--baseline) * 10 + 2vw);margin-top:calc(var(--baseline) * 6 + 1vw);width:calc(var(--baseline) * 10 + 2vw)}.page--author__website{margin-top:calc(var(--baseline) * 4 + .25vw)}.page--search form{align-items:flex-start;display:flex;flex-wrap:wrap}@media all and (max-width:37.4375em){.page--search input{margin-bottom:calc(var(--baseline) * 2)}}@media all and (min-width:20em){.page--search input{flex:1 0 auto;margin-right:calc(var(--baseline) * 2)}}@media all and (max-width:37.4375em){.page--search button{width:100%}}.subpages__title{border-top:1px solid var(--light);padding-top:calc(var(--baseline) * 6 + .5vw)}.subpages__list{list-style:initial;margin-left:2ch}.subpages__list ul{list-style:initial;margin:0 0 0 2ch}.subpages__list li{padding-bottom:0}.readmore{display:inline-block;color:var(--gray);font-size:.9374999997rem;font-style:italic;text-decoration:underline;-webkit-text-decoration-skip:ink;text-decoration-skip-ink:auto}.align-left{text-align:left}.align-right{text-align:right}.align-center{text-align:center}.align-justify{text-align:justify}.msg{background-color:var(--lighter);border-left:3px solid var(--light);font-size:.9374999997rem;padding:calc(var(--baseline) * 4) calc(var(--baseline) * 6);position:relative}.msg--highlight{border-left-color:var(--highlight-color)}.msg--info{border-left-color:var(--info-color)}.msg--success{border-left-color:var(--success-color)}.msg--warning{border-left-color:var(--warning-color)}.ordered-list{counter-reset:listCounter}.ordered-list li{counter-increment:listCounter;list-style:none;padding-left:.3rem;position:relative}.ordered-list li::before{color:var(--color);content:counter(listCounter,decimal-leading-zero) ".";font-variation-settings:"wght" var(--font-weight-bold);left:-2rem;position:absolute}.dropcap:first-letter{color:var(--headings-color);float:left;font-size:3.6355864383rem;line-height:.7;margin-right:.6rem;padding:calc(var(--baseline) * 2) calc(var(--baseline) * 2) calc(var(--baseline) * 2) 0}.pec-wrapper{height:100%;left:0;position:absolute;top:0;width:100%}.pec-overlay{align-items:center;background-color:var(--lighter);font-size:14px;display:none;height:inherit;justify-content:center;line-height:1.4;padding:1rem;position:relative;text-align:center}@media all and (min-width:37.5em){.pec-overlay{font-size:16px;line-height:var(--line-height);padding:1rem 2rem}}.pec-overlay.is-active{display:flex}.pec-overlay-inner p{margin:0 0 1rem}.pagination{display:flex;gap:calc(var(--baseline) * 2);justify-content:center;margin-top:calc(var(--baseline) * 12 + 1vw)}@media all and (min-width:56.25em){.pagination{margin-top:calc(var(--baseline) * 18 + 1vw)}}.footer{border-top:1px solid var(--light);font-size:.9374999997rem;padding:calc(var(--baseline) * 9 + 1vw) 0 calc(var(--baseline) * 6 + 1vw);margin:calc(var(--baseline) * 12 + 1vw) auto 0;max-width:var(--page-width);text-align:center}.footer--glued{border:none;padding-top:0}.footer__nav ul{list-style:none;margin:0}.footer__nav ul li{display:inline-block;padding:var(--baseline) .5rem}*+.footer__social{margin-top:calc(var(--baseline) * 6 + .5vw)}.footer__social svg{fill:var(--dark);height:1rem;margin:0 .5rem;-webkit-transition:all .12s linear 0s;transition:all .12s linear 0s;width:1rem}.footer__social svg:hover{fill:var(--gray)}.footer__copyright{font-size:.8239746086rem;margin-top:var(--baseline)}.footer__copyright>:first-child{margin:0}.footer__bttop{background:var(--page-bg);bottom:calc(var(--baseline) * 5);border-radius:50%;border-color:var(--light);line-height:1;opacity:0;padding:calc(var(--baseline) * 2);position:fixed;right:2rem;text-align:center;width:auto!important;visibility:hidden;z-index:999}@media all and (min-width:56.25em){.footer__bttop{bottom:calc(var(--baseline) * 10)}}.footer__bttop:hover{border-color:var(--dark);opacity:1}.footer__bttop.is-visible{visibility:visible;opacity:1}.gallery{margin:calc(var(--baseline) * 6 + 1vw) calc(var(--gallery-gap) * -1)}@media all and (min-width:20em){.gallery{display:flex;flex-wrap:wrap}}@media all and (min-width:56.25em){.gallery-wrapper--wide{display:flex;justify-content:center;margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:0 var(--page-margin)}.gallery-wrapper--wide .gallery{max-width:var(--page-width)}}@media all and (min-width:56.25em){.gallery-wrapper--full{margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:0 var(--page-margin)}}@media all and (min-width:20em){.gallery[data-columns="1"] .gallery__item{flex:1 0 100%}}@media all and (min-width:30em){.gallery[data-columns="2"] .gallery__item{flex:1 0 50%}}@media all and (min-width:37.5em){.gallery[data-columns="3"] .gallery__item{flex:1 0 33.333%}}@media all and (min-width:56.25em){.gallery[data-columns="4"] .gallery__item{flex:0 1 25%}}@media all and (min-width:56.25em){.gallery[data-columns="5"] .gallery__item{flex:0 1 20%}}@media all and (min-width:56.25em){.gallery[data-columns="6"] .gallery__item{flex:0 1 16.666%}}@media all and (min-width:56.25em){.gallery[data-columns="7"] .gallery__item{flex:1 0 14.285%}}@media all and (min-width:56.25em){.gallery[data-columns="8"] .gallery__item{flex:1 0 12.5%}}.gallery__item{margin:0;padding:var(--gallery-gap);position:relative}@media all and (min-width:20em){.gallery__item{flex:1 0 50%}}@media all and (min-width:30em){.gallery__item{flex:1 0 33.333%}}@media all and (min-width:37.5em){.gallery__item{flex:1 0 25%}}.gallery__item a{border-radius:calc(var(--border-radius) * 4);display:block;height:100%;width:100%}.gallery__item a::after{background:-webkit-gradient(linear,left bottom,left top,from(rgba(0,0,0,.4)),to(rgba(0,0,0,0)));background:linear-gradient(to top,rgba(0,0,0,.4) 0,rgba(0,0,0,0) 100%);border-radius:inherit;bottom:var(--gallery-gap);content:"";display:block;opacity:0;left:var(--gallery-gap);height:calc(100% - var(--gallery-gap) * 2);position:absolute;right:var(--gallery-gap);top:var(--gallery-gap);-webkit-transition:all .24s ease-out;transition:all .24s ease-out;width:calc(100% - var(--gallery-gap) * 2)}.gallery__item a:hover::after{opacity:1}.gallery__item img{border-radius:inherit;display:block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}.gallery__item figcaption{bottom:1.2rem;color:var(--white);left:50%;opacity:0;position:absolute;text-align:center;-webkit-transform:translate(-50%,1.2rem);transform:translate(-50%,1.2rem);-webkit-transition:all .24s ease-out;transition:all .24s ease-out}.gallery__item:hover figcaption{opacity:1;-webkit-transform:translate(-50%,0);transform:translate(-50%,0)}img[loading]{opacity:0}img.is-loaded{opacity:1;transition:opacity 1s cubic-bezier(.215, .61, .355, 1)}
+    
+    :root {
+      --page-margin:        6vw;
+      --page-width:         66rem;
+      --entry-width:        42rem; 
+      --navbar-height:      4.4rem; 
+      --border-radius:      3px;
+      --baseline:           0.28333rem;
+      --gallery-gap:        calc(var(--baseline) * 1.5); 
+      --body-font:          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      --heading-font:       -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      --logo-font:          var(--body-font);
+      --menu-font:          var(--body-font);
+      --font-size:          clamp(1.1rem, 1.1rem + (0.09999999999999987 * ((100vw - 20rem) / 70)), 1.2rem);
+      --font-weight-normal: 400; 
+      --font-weight-bold:   600; 
+      --line-height:        1.7;
+      --letter-spacing:     0em;  
+      --headings-weight:    500;
+      --headings-transform: none;
+      --headings-style:     normal;
+      --headings-letter-spacing: 0em;
+      --headings-line-height: 1.2;
+      --hero-height:        50vh;
+      --feed-image-size:    8rem;
+                          
+     
+        --white:              #FFFFFF;
+        --black:              #17181E;
+        --helper:             #FFFFFF;
+        --dark:               #17181E;
+        --gray:               #57585a;
+        --light:              #CACBCF;
+        --lighter:            #F3F3F3;
+        --page-bg:            #FFFFFF; 
+        --color:              #D73A42;   
+        --text-color:         #17181E;
+        --headings-color:     #17181E;
+        --link-color:         #17181E;
+        --link-color-hover:   #D73A42;    
+        --nav-link-color:     #17181E;
+        --nav-link-color-hover: #17181E;  
+        --logo-color:         #17181E;   
+        --highlight-color:    #FFC700;
+        --info-color:         #67B1F3;
+        --success-color:      #00A563;
+        --warning-color:      #EE4E4E;
+    
+  } 
+      @media all and (min-width: 56.25em) {
+        :root {
+          --navbar-height: 6rem;
+        }
+      } 
+   
+      @media (prefers-color-scheme: dark) {
+        :root {                
+          --white:              #FFFFFF;
+          --black:              #1e1e1e;
+          --helper:             #1e1e1e;
+          --dark:               #CECBCB;
+          --gray:               #9D9D9D;
+          --light:              #373737;
+          --lighter:            #1e1e1e;
+          --page-bg:            #181818; 
+          --color:              #FFC074;   
+          --text-color:         #BFBFBF;
+          --headings-color:     #EEEDED;
+          --link-color:         #EEEDED;
+          --link-color-hover:   #FFC074;    
+          --nav-link-color:     rgba(255,255,255,1);
+          --nav-link-color-hover: rgba(255,255,255,.7);  
+          --logo-color:         #FFFFFF;   
+          --highlight-color:    #F6DC90;
+          --info-color:         #5B9ED5;
+          --success-color:      #54A468;
+          --warning-color:      #FB6762;
+        }        
+      }
+    *,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+article,
+aside,
+footer,
+header,
+hgroup,
+main,
+nav,
+section {
+  display: block;
+}
+
+li {
+  list-style: none;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+  vertical-align: top;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+address {
+  font-style: normal;
+}
+
+::-moz-selection {
+  background: var(--color);
+  color: var(--white);
+}
+
+::selection {
+  background: var(--color);
+  color: var(--white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color) !important;
+  outline-offset: 2px;
+}
+
+html {
+  font-size: var(--font-size);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+html.no-scroll {
+  overflow: hidden;
+  position: fixed;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-color);
+  font-family: var(--body-font);
+  font-variation-settings: "wght" var(--font-weight-normal);
+  letter-spacing: var(--letter-spacing);
+  line-height: var(--line-height);
+  -ms-scroll-chaining: none;
+      overscroll-behavior: none;
+}
+
+a {
+  text-decoration: none;
+}
+a {
+  color: var(--link-color);
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+}
+a:hover {
+  color: var(--link-color-hover);
+}
+a:active {
+  color: var(--link-color-hover);
+}
+a:focus {
+  outline: none;
+}
+
+.invert {
+  color: var(--link-color-hover);
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+}
+.invert:hover {
+  color: var(--link-color);
+}
+.invert:active {
+  color: var(--link-color);
+}
+.invert:focus {
+  outline: none;
+}
+
+p,
+ul,
+ol,
+dl {
+  margin-top: calc(var(--baseline) * 4 + 0.25vw);
+}
+
+blockquote,
+figure,
+hr,
+pre,
+table {
+  margin-top: calc(var(--baseline) * 6 + 0.5vw);
+  margin-bottom: calc(var(--baseline) * 6 + 0.5vw);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--headings-color);
+  font-family: var(--heading-font);
+  font-variation-settings: "wght" var(--headings-weight);
+  font-style: var(--headings-style);
+  -ms-hyphens: manual;
+      hyphens: manual;
+  letter-spacing: var(--headings-letter-spacing);
+  line-height: var(--headings-line-height);
+  margin-top: calc(var(--baseline) * 6 + 1vw);
+  text-transform: var(--headings-transform);
+}
+
+h1,
+.h1 {
+  font-size: clamp(1.5710900065rem, 1.5710900065rem + 1.424540906 * (100vw - 20rem) / 70, 2.9956309125rem);
+  font-family: var(--heading-font);
+}
+
+h2,
+.h2 {
+  font-size: clamp(1.3808408252rem, 1.3808408252rem + 0.9332127447 * (100vw - 20rem) / 70, 2.3140535699rem);
+}
+
+h3,
+.h3 {
+  font-size: clamp(1.2136296308rem, 1.2136296308rem + 0.4621997101 * (100vw - 20rem) / 70, 1.6758293408rem);
+}
+
+h4,
+.h4 {
+  font-size: clamp(1.1377777785rem, 1.1377777785rem + 0.1567604947 * (100vw - 20rem) / 70, 1.2945382732rem);
+}
+
+h5,
+.h5 {
+  font-size: clamp(1.066666667rem, 1.066666667rem + 0.0711111115 * (100vw - 20rem) / 70, 1.1377777785rem);
+}
+
+h6,
+.h6 {
+  font-size: clamp(1rem, 1rem + 0 * (100vw - 20rem) / 70, 1rem);
+}
+
+h2 + *,
+h3 + *,
+h4 + *,
+h5 + *,
+h6 + * {
+  margin-top: calc(var(--baseline) * 2 + 0.25vw);
+}
+
+b,
+strong {
+  font-variation-settings: "wght" var(--font-weight-bold);
+}
+
+blockquote {
+  border-top: 2px solid var(--dark);
+  border-bottom: 2px solid var(--dark);
+  color: var(--headings-color);
+  font-family: var(--heading-font);
+  font-style: italic;
+  font-variation-settings: "wght" var(--font-weight-bold);
+  padding: calc(var(--baseline) * 6 + 1vw) 2rem;
+  font-size: clamp(1.1377777785rem, 1.1377777785rem + 0.1567604947 * (100vw - 20rem) / 70, 1.2945382732rem);
+}
+blockquote > :nth-child(1) {
+  margin-top: 0;
+}
+
+ul,
+ol {
+  margin-left: 3ch;
+}
+ul > li,
+ol > li {
+  list-style: inherit;
+  padding: 0 0 var(--baseline) 1ch;
+}
+
+dl dt {
+  font-variation-settings: "wght" var(--font-weight-bold);
+}
+
+pre {
+  background-color: var(--lighter);
+  font-size: 0.8239746086rem;
+  padding: calc(var(--baseline) * 6);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+pre > code {
+  color: var(--text-color);
+  display: inline-block;
+  font-size: inherit;
+  padding: 0;
+}
+
+code {
+  background-color: var(--lighter);
+  color: var(--color);
+  font-size: 0.8239746086rem;
+  font-family: Menlo, Monaco, Consolas, Courier New, monospace;
+}
+
+table {
+  border: 1px solid var(--light);
+  border-collapse: collapse;
+  border-spacing: 0;
+  vertical-align: top;
+  text-align: left;
+  width: 100%;
+}
+@media all and (max-width: 37.4375em) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+table th {
+  font-variation-settings: "wght" var(--font-weight-bold);
+  padding: calc(var(--baseline) * 2.5) calc(var(--baseline) * 4);
+}
+table td {
+  border-top: 1px solid var(--light);
+  padding: calc(var(--baseline) * 2.5) calc(var(--baseline) * 4);
+}
+
+.table-striped tr:nth-child(2n) {
+  background: var(--lighter);
+}
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid var(--light);
+}
+.table-title th {
+  background: var(--lighter);
+}
+
+figcaption {
+  clear: both;
+  color: var(--gray);
+  font-style: italic;
+  font-size: 0.7241964329rem;
+  padding: calc(var(--baseline) * 3) 0 0;
+  text-align: center;
+}
+
+kbd {
+  background: var(--dark);
+  border-radius: 2px;
+  color: var(--white);
+  font-family: Menlo, Monaco, Consolas, Courier New, monospace;
+  font-size: 0.8789062495rem;
+  padding: calc(var(--baseline) * 0.5) calc(var(--baseline) * 1.5);
+}
+
+sub,
+sup {
+  font-size: 65%;
+}
+
+small {
+  font-size: 0.8789062495rem;
+}
+
+hr,
+.separator {
+  background: none;
+  border: none;
+  height: auto;
+  line-height: 1;
+  max-width: none;
+  text-align: center;
+}
+hr::before,
+.separator::before {
+  content: "•••";
+  color: var(--dark);
+  font-size: 1rem;
+  font-variation-settings: "wght" var(--font-weight-bold);
+  letter-spacing: 1.1377777785rem;
+  padding-left: 1.1377777785rem;
+}
+
+.separator--dot::before {
+  content: "•";
+  color: var(--dark);
+  font-size: 1rem;
+  font-variation-settings: "wght" var(--font-weight-bold);
+  letter-spacing: 1.1377777785rem;
+  padding-left: 1.1377777785rem;
+}
+.separator--long-line {
+  position: relative;
+}
+.separator--long-line::before {
+  content: "";
+  height: 1rem;
+}
+.separator--long-line::after {
+  border-top: 1px solid var(--light);
+  content: "";
+  height: 1px;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  left: 0;
+}
+
+.btn, [type=button],
+[type=submit],
+button {
+  align-items: center;
+  background: none;
+  border: 1px solid var(--dark);
+  border-radius: calc(var(--border-radius) * 10);
+  color: var(--dark);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--menu-font);
+  font-size: 0.8239746086rem;
+  font-variation-settings: "wght" var(--font-weight-bold);
+  overflow: hidden;
+  padding: calc(var(--baseline) * 2) calc(var(--baseline) * 4);
+  text-align: center;
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+  vertical-align: middle;
+  will-change: transform;
+}
+@media all and (max-width: 19.9375em) {
+  .btn, [type=button],
+  [type=submit],
+  button {
+    width: 100%;
+  }
+}
+.btn:hover, [type=button]:hover,
+[type=submit]:hover,
+button:hover, .btn:active, [type=button]:active,
+[type=submit]:active,
+button:active, .btn:focus, [type=button]:focus,
+[type=submit]:focus,
+button:focus {
+  background-color: var(--dark);
+  color: var(--helper);
+}
+.btn--icon {
+  gap: 0.3rem;
+  justify-content: center;
+}
+.btn--icon svg {
+  stroke: currentColor;
+}
+@media all and (min-width: 20em) {
+  .btn + .btn, [type=button] + .btn,
+  [type=submit] + .btn,
+  button + .btn, .btn + [type=button], [type=button] + [type=button],
+  [type=submit] + [type=button],
+  button + [type=button],
+  .btn + [type=submit],
+  [type=button] + [type=submit],
+  [type=submit] + [type=submit],
+  button + [type=submit],
+  .btn + button,
+  [type=button] + button,
+  [type=submit] + button,
+  button + button {
+    margin-left: calc(var(--baseline) * 2);
+  }
+}
+@media all and (max-width: 37.4375em) {
+  .btn + .btn, [type=button] + .btn,
+  [type=submit] + .btn,
+  button + .btn, .btn + [type=button], [type=button] + [type=button],
+  [type=submit] + [type=button],
+  button + [type=button],
+  .btn + [type=submit],
+  [type=button] + [type=submit],
+  [type=submit] + [type=submit],
+  button + [type=submit],
+  .btn + button,
+  [type=button] + button,
+  [type=submit] + button,
+  button + button {
+    margin-bottom: calc(var(--baseline) * 2);
+  }
+}
+.btn:disabled, [type=button]:disabled,
+[type=submit]:disabled,
+button:disabled, .btn[disabled], [disabled][type=button],
+[disabled][type=submit],
+button[disabled] {
+  background-color: var(--light);
+  border-color: var(--light);
+  color: var(--gray);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+[type=button],
+[type=submit],
+button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+fieldset {
+  border: 1px solid var(--light);
+  margin: calc(var(--baseline) * 6 + 1vw) 0 0;
+  padding: calc(var(--baseline) * 6);
+}
+fieldset > legend {
+  margin-left: -1rem;
+  padding: 0 1rem;
+}
+
+legend {
+  font-variation-settings: "wght" 500;
+  padding: 0;
+}
+
+label {
+  font-variation-settings: "wght" 500;
+  margin: 0 calc(var(--baseline) * 4) calc(var(--baseline) * 3) 0;
+}
+
+[type=text],
+[type=url],
+[type=tel],
+[type=number],
+[type=email],
+[type=search],
+textarea,
+select {
+  background-color: var(--page-bg);
+  border: none;
+  border: 1px solid var(--light);
+  color: var(--text-color);
+  font-size: 1rem;
+  outline: none;
+  padding: calc(var(--baseline) * 1.2) calc(var(--baseline) * 3);
+  vertical-align: middle;
+  width: 100%;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+@media all and (min-width: 37.5em) {
+  [type=text],
+  [type=url],
+  [type=tel],
+  [type=number],
+  [type=email],
+  [type=search],
+  textarea,
+  select {
+    width: auto;
+  }
+}
+[type=text]:focus,
+[type=url]:focus,
+[type=tel]:focus,
+[type=number]:focus,
+[type=email]:focus,
+[type=search]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--dark);
+}
+
+input[type=checkbox],
+input[type=radio] {
+  opacity: 0;
+  position: absolute;
+}
+input[type=checkbox] + label,
+input[type=radio] + label {
+  position: relative;
+  margin-left: -1px;
+  cursor: pointer;
+  padding: 0;
+}
+input[type=checkbox] + label:before,
+input[type=radio] + label:before {
+  background-color: var(--white);
+  border: 1px solid var(--light);
+  border-radius: 2px;
+  content: "";
+  display: inline-block;
+  height: calc(var(--baseline) * 5);
+  line-height: calc(var(--baseline) * 5);
+  margin-right: calc(var(--baseline) * 4);
+  vertical-align: middle;
+  text-align: center;
+  width: calc(var(--baseline) * 5);
+}
+input[type=checkbox]:checked + label:before,
+input[type=radio]:checked + label:before {
+  content: "";
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 8'%3e%3cpolygon points='9.53 0 4.4 5.09 1.47 2.18 0 3.64 2.93 6.54 4.4 8 5.87 6.54 11 1.46 9.53 0' fill='%23d73a42'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-size: 11px 8px;
+  background-position: 50% 50%;
+}
+
+input[type=radio] + label:before {
+  border-radius: 50%;
+}
+input[type=radio]:checked + label:before {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3ccircle cx='4' cy='4' r='4' fill='%23d73a42'/%3e%3c/svg%3e");
+}
+
+[type=file] {
+  margin-bottom: calc(var(--baseline) * 6);
+  width: 100%;
+}
+
+select {
+  max-width: 100%;
+  width: auto;
+  position: relative;
+}
+select:not([multiple]) {
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6"><polygon points="3 6 3 6 0 0 6 0 3 6" fill="%238a8b8c"/></svg>') no-repeat 90% 50%;
+  background-size: 8px;
+  padding-right: calc(var(--baseline) * 12);
+}
+
+select[multiple] {
+  border: 1px solid var(--light);
+  padding: calc(var(--baseline) * 6);
+  width: 100%;
+}
+select[multiple]:hover {
+  border-color: var(--light);
+}
+select[multiple]:focus {
+  border-color: var(--dark);
+}
+select[multiple]:disabled {
+  background-color: var(--light);
+  cursor: not-allowed;
+}
+select[multiple]:disabled:hover {
+  border-color: var(--light);
+}
+
+textarea {
+  display: block;
+  overflow: auto;
+  resize: vertical;
+  max-width: 100%;
+}
+
+.top {
+  align-items: center;
+  display: flex;
+  height: var(--navbar-height);
+  position: relative;
+  padding: 0 var(--page-margin);
+  -webkit-transition: background 0.5s ease;
+  transition: background 0.5s ease;
+  width: 100%;
+  z-index: 2;
+}
+@media all and (min-width: 56.25em) {
+  .top {
+    justify-content: space-between;
+    height: var(--navbar-height);
+  }
+}
+.top.sticky {
+  background: var(--page-bg);
+  position: sticky;
+  top: -100px;
+  -webkit-animation: slideDown 0.5s cubic-bezier(0.17, 0.67, 0, 1) forwards;
+          animation: slideDown 0.5s cubic-bezier(0.17, 0.67, 0, 1) forwards;
+}
+@-webkit-keyframes slideDown {
+  from {
+    opacity: 0;
+    top: -100px;
+  }
+  to {
+    opacity: 1;
+    top: 0;
+  }
+}
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    top: -100px;
+  }
+  to {
+    opacity: 1;
+    top: 0;
+  }
+}
+
+.logo {
+  color: var(--logo-color) !important;
+  font-size: 1.2136296308rem;
+  font-family: var(--logo-font);
+  font-variation-settings: "wght" var(--font-weight-bold);
+  margin-right: auto;
+  order: 1;
+}
+.logo > img {
+  height: var(--navbar-height);
+  -o-object-fit: contain;
+     object-fit: contain;
+  padding: calc(var(--baseline) * 2) 0;
+  width: auto;
+}
+
+.search {
+  order: 2;
+}
+@media all and (min-width: 56.25em) {
+  .search {
+    order: 3;
+  }
+}
+.search__btn {
+  border-color: var(--light);
+  margin: 0;
+  height: 2.2rem;
+  padding: 0;
+  width: 2.2rem;
+}
+@media all and (min-width: 56.25em) {
+  .search__btn {
+    margin-left: 2rem;
+  }
+}
+.search__btn:hover, .search__btn:focus {
+  border-color: var(--dark);
+}
+.search__form {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.search__form button {
+  width: auto;
+  flex-shrink: 0;
+}
+.search__input {
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--dark);
+  display: block;
+  font-family: var(--heading-font);
+  padding: 0;
+  width: 90%;
+}
+.search__input:focus-visible {
+  outline: none !important;
+}
+.search__overlay {
+  background-color: var(--page-bg);
+  -webkit-box-shadow: 0 3px 30px rgba(0, 0, 0, 0.05);
+          box-shadow: 0 3px 30px rgba(0, 0, 0, 0.05);
+  left: 0;
+  opacity: 0;
+  position: fixed;
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+  top: 0;
+  visibility: hidden;
+  width: 100%;
+  z-index: 2005;
+}
+.search__overlay-inner {
+  -webkit-animation: slideininput 0.24s 1s forwards;
+          animation: slideininput 0.24s 1s forwards;
+  align-items: center;
+  display: flex;
+  height: calc(var(--navbar-height) * 3);
+  justify-content: space-between;
+  padding: 0 var(--page-margin);
+  opacity: 0;
+  scale: 0.9;
+}
+@-webkit-keyframes slideininput {
+  60% {
+    opacity: 0;
+    scale: 0.9;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes slideininput {
+  60% {
+    opacity: 0;
+    scale: 0.9;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.search__overlay.expanded {
+  -webkit-transform: translate(0, 0);
+          transform: translate(0, 0);
+  opacity: 1;
+  display: block;
+  visibility: visible;
+}
+
+.navbar {
+  order: 3;
+}
+.navbar .navbar__menu {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media all and (max-width: 56.1875em) {
+  .navbar .navbar__menu {
+    display: none;
+  }
+}
+.navbar .navbar__menu li {
+  font-family: var(--menu-font);
+  display: block;
+  font-size: 0.8789062495rem;
+  line-height: var(--line-height);
+  font-variation-settings: "wght" 500;
+  padding: 0;
+  position: relative;
+  width: auto;
+}
+.navbar .navbar__menu li a,
+.navbar .navbar__menu li span[aria-haspopup=true] {
+  color: var(--nav-link-color);
+  display: block;
+  padding: 0 0.6rem;
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+}
+.navbar .navbar__menu li a:active, .navbar .navbar__menu li a:focus, .navbar .navbar__menu li a:hover,
+.navbar .navbar__menu li span[aria-haspopup=true]:active,
+.navbar .navbar__menu li span[aria-haspopup=true]:focus,
+.navbar .navbar__menu li span[aria-haspopup=true]:hover {
+  color: var(--nav-link-color-hover);
+}
+.navbar .navbar__menu li span {
+  color: var(--nav-link-color);
+  cursor: default;
+  display: block;
+  padding: 0 0.6rem;
+}
+.navbar .navbar__menu > li:hover > a, .navbar .navbar__menu > li:hover > span[aria-haspopup=true] {
+  color: var(--nav-link-color-hover);
+}
+.navbar .has-submenu:active > .navbar__submenu,
+.navbar .has-submenu:focus > .navbar__submenu,
+.navbar .has-submenu:hover > .navbar__submenu {
+  left: 0;
+  opacity: 1;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+  visibility: visible;
+  margin-top: 0.8rem;
+}
+.navbar .has-submenu:active > .navbar__submenu:before,
+.navbar .has-submenu:focus > .navbar__submenu:before,
+.navbar .has-submenu:hover > .navbar__submenu:before {
+  content: "";
+  height: 1rem;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  top: -1rem;
+}
+.navbar .has-submenu:active > .navbar__submenu.is-right-submenu,
+.navbar .has-submenu:focus > .navbar__submenu.is-right-submenu,
+.navbar .has-submenu:hover > .navbar__submenu.is-right-submenu {
+  left: auto;
+  right: 0;
+  -webkit-transform-origin: right top;
+          transform-origin: right top;
+}
+.navbar .has-submenu .has-submenu:active > .navbar__submenu,
+.navbar .has-submenu .has-submenu:focus > .navbar__submenu,
+.navbar .has-submenu .has-submenu:hover > .navbar__submenu {
+  top: 0;
+  margin-top: 0;
+}
+.navbar .has-submenu .has-submenu:active > .navbar__submenu.is-right-submenu,
+.navbar .has-submenu .has-submenu:focus > .navbar__submenu.is-right-submenu,
+.navbar .has-submenu .has-submenu:hover > .navbar__submenu.is-right-submenu {
+  top: 0;
+  margin-top: 0;
+}
+.navbar .navbar__submenu {
+  background: var(--lighter);
+  border-radius: calc(var(--border-radius) * 4);
+  left: -9999px;
+  list-style-type: none;
+  margin: 0;
+  padding: 1rem 0.85rem;
+  position: absolute;
+  visibility: hidden;
+  white-space: nowrap;
+  z-index: 1;
+  opacity: 0;
+  -webkit-transform: scale(0.8);
+          transform: scale(0.8);
+  -webkit-transform-origin: 0 top;
+          transform-origin: 0 top;
+  -webkit-transition: opacity 0.15s, -webkit-transform 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+  transition: opacity 0.15s, -webkit-transform 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+  transition: opacity 0.15s, transform 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+  transition: opacity 0.15s, transform 0.3s cubic-bezier(0.275, 1.375, 0.8, 1), -webkit-transform 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+}
+.navbar .navbar__submenu__submenu {
+  z-index: 2;
+}
+.navbar .navbar__submenu li {
+  line-height: 1.5;
+  font-size: 0.8789062495rem;
+}
+.navbar .navbar__submenu li a,
+.navbar .navbar__submenu li span[aria-haspopup=true] {
+  border-radius: calc(var(--border-radius) * 3);
+  color: var(--nav-link-color-hover);
+  padding: 0.5rem 1rem;
+  -webkit-transition: all 0.24s ease;
+  transition: all 0.24s ease;
+}
+.navbar .navbar__submenu li a:active, .navbar .navbar__submenu li a:focus, .navbar .navbar__submenu li a:hover,
+.navbar .navbar__submenu li span[aria-haspopup=true]:active,
+.navbar .navbar__submenu li span[aria-haspopup=true]:focus,
+.navbar .navbar__submenu li span[aria-haspopup=true]:hover {
+  background: var(--page-bg);
+  color: var(--nav-link-color);
+}
+.navbar .navbar__submenu li span {
+  color: var(--nav-link-color-hover) !important;
+  padding: 0.5rem 1rem;
+}
+.navbar .navbar__submenu li:hover > a, .navbar .navbar__submenu li:hover > span[aria-haspopup=true] {
+  color: var(--nav-link-color);
+}
+.navbar .navbar__toggle {
+  background: var(--black);
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border: none;
+  cursor: pointer;
+  display: block;
+  line-height: 1;
+  margin: 0;
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  right: 0;
+  margin-left: 0.75rem;
+  text-transform: none;
+  z-index: 2004;
+  height: 3.2rem;
+  padding: 0;
+  width: 3.2rem;
+}
+@media all and (min-width: 56.25em) {
+  .navbar .navbar__toggle {
+    display: none;
+  }
+}
+.navbar .navbar__toggle:hover, .navbar .navbar__toggle:focus {
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  outline: none;
+  -webkit-transform: none;
+          transform: none;
+}
+.navbar .navbar__toggle-box {
+  width: 20px;
+  height: 14px;
+  display: inline-block;
+  position: relative;
+}
+.navbar .navbar__toggle-inner {
+  display: block;
+  top: 50%;
+  text-indent: -9999999em;
+}
+.navbar .navbar__toggle-inner::before {
+  content: "";
+  display: block;
+  top: -5px;
+}
+.navbar .navbar__toggle-inner::after {
+  content: "";
+  display: block;
+  bottom: -5px;
+}
+.navbar .navbar__toggle-inner, .navbar .navbar__toggle-inner::before, .navbar .navbar__toggle-inner::after {
+  width: 20px;
+  height: 1px;
+  background-color: var(--white);
+  position: absolute;
+  -webkit-transition: opacity 0.14s ease-out, -webkit-transform;
+  transition: opacity 0.14s ease-out, -webkit-transform;
+  transition: transform, opacity 0.14s ease-out;
+  transition: transform, opacity 0.14s ease-out, -webkit-transform;
+}
+.navbar .navbar__toggle-inner {
+  -webkit-transition-duration: 0.075s;
+          transition-duration: 0.075s;
+  -webkit-transition-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+          transition-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+}
+.navbar .navbar__toggle-inner::before {
+  -webkit-transition: top 0.075s ease 0.12s, opacity 0.075s ease;
+  transition: top 0.075s ease 0.12s, opacity 0.075s ease;
+}
+.navbar .navbar__toggle-inner::after {
+  -webkit-transition: bottom 0.075s ease 0.12s, -webkit-transform 0.075s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  transition: bottom 0.075s ease 0.12s, -webkit-transform 0.075s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  transition: bottom 0.075s ease 0.12s, transform 0.075s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  transition: bottom 0.075s ease 0.12s, transform 0.075s cubic-bezier(0.55, 0.055, 0.675, 0.19), -webkit-transform 0.075s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+}
+.navbar .navbar__toggle.is-active .navbar__toggle-inner {
+  -webkit-transform: rotate(45deg);
+          transform: rotate(45deg);
+  -webkit-transition-delay: 0.12s;
+          transition-delay: 0.12s;
+  -webkit-transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+          transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+.navbar .navbar__toggle.is-active .navbar__toggle-inner::before {
+  top: 0;
+  opacity: 0;
+  -webkit-transition: top 0.075s ease, opacity 0.075s ease 0.12s;
+  transition: top 0.075s ease, opacity 0.075s ease 0.12s;
+}
+.navbar .navbar__toggle.is-active .navbar__toggle-inner::after {
+  bottom: 0;
+  -webkit-transform: rotate(-90deg);
+          transform: rotate(-90deg);
+  -webkit-transition: bottom 0.075s ease, -webkit-transform 0.075s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s;
+  transition: bottom 0.075s ease, -webkit-transform 0.075s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s;
+  transition: bottom 0.075s ease, transform 0.075s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s;
+  transition: bottom 0.075s ease, transform 0.075s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s, -webkit-transform 0.075s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s;
+}
+
+.navbar_mobile_overlay {
+  background: var(--page-bg);
+  height: calc(100vh - 4.4rem);
+  left: 0;
+  opacity: 1;
+  overflow: auto;
+  pointer-events: auto;
+  position: fixed;
+  top: 4.4rem;
+  -webkit-transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  width: 100%;
+  z-index: 1001;
+}
+.navbar_mobile_overlay.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+.navbar_mobile_overlay .navbar__menu {
+  margin: 24px;
+}
+.navbar_mobile_overlay .navbar__menu li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.navbar_mobile_overlay .navbar__menu li a,
+.navbar_mobile_overlay .navbar__menu li span {
+  color: var(--dark);
+  display: block;
+  padding: calc(var(--baseline) * 2);
+  position: relative;
+}
+.navbar_mobile_overlay .navbar__menu li a:active, .navbar_mobile_overlay .navbar__menu li a:focus, .navbar_mobile_overlay .navbar__menu li a:hover,
+.navbar_mobile_overlay .navbar__menu li span:active,
+.navbar_mobile_overlay .navbar__menu li span:focus,
+.navbar_mobile_overlay .navbar__menu li span:hover {
+  color: var(--dark);
+}
+.navbar_mobile_overlay .navbar__menu li a[aria-haspopup=true]::after,
+.navbar_mobile_overlay .navbar__menu li span[aria-haspopup=true]::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 5px 5px 0 5px;
+  border-color: currentColor transparent transparent transparent;
+  left: calc(var(--baseline) * 2);
+  top: 15px;
+  position: relative;
+}
+.navbar_mobile_overlay .navbar__submenu {
+  margin: 0;
+  padding: 0;
+  visibility: hidden;
+}
+.navbar_mobile_overlay .navbar__submenu[aria-hidden=false] {
+  visibility: visible;
+}
+.navbar_mobile_overlay .navbar__submenu_wrapper {
+  height: 0;
+  opacity: 0;
+  overflow: hidden;
+  -webkit-transition: all 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+  transition: all 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+}
+.navbar_mobile_overlay .navbar__submenu_wrapper.is-active {
+  height: auto;
+  opacity: 1;
+}
+
+.navbar_mobile_sidebar {
+  background: var(--page-bg);
+  -webkit-box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+          box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+  height: 100vh;
+  left: 0;
+  max-width: 400px;
+  overflow: auto;
+  position: fixed;
+  top: 0;
+  -webkit-transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  width: 80%;
+  z-index: 1001;
+}
+.navbar_mobile_sidebar.is-hidden {
+  left: -400px;
+}
+.navbar_mobile_sidebar .navbar__menu {
+  margin: 24px;
+}
+.navbar_mobile_sidebar .navbar__menu li {
+  font-family: var(--menu-font);
+  font-size: 16px;
+  list-style: none;
+  line-height: 1.3;
+  margin: 0;
+  padding: 0;
+}
+.navbar_mobile_sidebar .navbar__menu li a,
+.navbar_mobile_sidebar .navbar__menu li .is-separator {
+  color: var(--dark);
+  display: block;
+  padding: 10px 20px 10px 0;
+  position: relative;
+}
+.navbar_mobile_sidebar .navbar__menu li a:active, .navbar_mobile_sidebar .navbar__menu li a:focus, .navbar_mobile_sidebar .navbar__menu li a:hover,
+.navbar_mobile_sidebar .navbar__menu li .is-separator:active,
+.navbar_mobile_sidebar .navbar__menu li .is-separator:focus,
+.navbar_mobile_sidebar .navbar__menu li .is-separator:hover {
+  color: var(--dark);
+}
+.navbar_mobile_sidebar .navbar__menu li a[aria-haspopup=true]::after,
+.navbar_mobile_sidebar .navbar__menu li .is-separator[aria-haspopup=true]::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 5px 5px 0 5px;
+  border-color: currentColor transparent transparent transparent;
+  right: 0;
+  top: 18px;
+  position: absolute;
+}
+.navbar_mobile_sidebar .navbar__submenu {
+  margin: 0 0 0 24px;
+  padding: 0;
+  visibility: hidden;
+}
+.navbar_mobile_sidebar .navbar__submenu[aria-hidden=false] {
+  visibility: visible;
+}
+.navbar_mobile_sidebar .navbar__submenu_wrapper {
+  height: 0;
+  opacity: 0;
+  overflow: hidden;
+  -webkit-transition: all 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+  transition: all 0.3s cubic-bezier(0.275, 1.375, 0.8, 1);
+}
+.navbar_mobile_sidebar .navbar__submenu_wrapper.is-active {
+  height: auto;
+  opacity: 1;
+}
+.navbar_mobile_sidebar__overlay {
+  background: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  opacity: 1;
+  pointer-events: auto;
+  position: fixed;
+  top: 0;
+  -webkit-transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  transition: all 0.3s cubic-bezier(0, 0, 0.3, 1);
+  width: 100%;
+  z-index: 10;
+}
+.navbar_mobile_sidebar__overlay.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.wrapper {
+  -webkit-box-sizing: content-box;
+          box-sizing: content-box;
+  max-width: var(--page-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-margin);
+  padding-right: var(--page-margin);
+}
+
+.entry-wrapper {
+  -webkit-box-sizing: content-box;
+          box-sizing: content-box;
+  max-width: var(--entry-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-margin);
+  padding-right: var(--page-margin);
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+}
+.hero--noimage::after {
+  background: var(--dark);
+  content: "";
+  display: block;
+  height: 1px;
+  bottom: 0;
+  width: calc(100% - var(--page-margin) * 2);
+  z-index: -1;
+  max-width: var(--page-width);
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translate(-50%, 0);
+          transform: translate(-50%, 0);
+}
+.hero__content {
+  padding-bottom: calc(var(--baseline) * 6 + 1.5vw);
+}
+.hero__content h1 > sup {
+  font-size: 1.066666667rem;
+  vertical-align: top;
+}
+.hero__content--centered {
+  text-align: center;
+}
+.hero__content--centered .content__meta {
+  justify-content: center;
+}
+.hero__cta {
+  margin-top: calc(var(--baseline) * 6);
+}
+.hero__image {
+  margin: 0 var(--page-margin);
+}
+.hero__image-wrapper {
+  position: relative;
+  background: var(--lighter);
+  border-radius: calc(var(--border-radius) * 4);
+}
+@media all and (min-width: 56.25em) {
+  .hero__image-wrapper {
+    height: var(--hero-height);
+  }
+}
+.hero__image-wrapper img {
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+@media all and (min-width: 56.25em) {
+  .hero__image-wrapper img {
+    height: var(--hero-height);
+  }
+}
+.hero__image > figcaption {
+  background: var(--page-bg);
+}
+@media all and (min-width: 56.25em) {
+  .hero__image > figcaption {
+    text-align: right;
+  }
+}
+
+.feed__item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(2rem + 2vw);
+  margin-top: calc(var(--baseline) * 12 + 2vw);
+}
+@media all and (min-width: 37.5em) {
+  .feed__item {
+    flex-wrap: nowrap;
+  }
+}
+.feed__item--centered {
+  justify-content: center;
+}
+.feed__content {
+  max-width: var(--entry-width);
+}
+.feed__image {
+  background: var(--lighter);
+  border-radius: calc(var(--border-radius) * 4);
+  flex-shrink: 0;
+  height: 100%;
+  margin: 0;
+  width: 100%;
+}
+@media all and (min-width: 37.5em) {
+  .feed__image {
+    height: calc(var(--feed-image-size) + 4vw);
+    width: calc(var(--feed-image-size) + 4vw);
+  }
+}
+.feed__image > img {
+  border-radius: inherit;
+  display: inline-block;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+.feed__image--wide {
+  max-width: var(--page-width);
+}
+.feed__meta {
+  align-items: center;
+  color: var(--gray);
+  display: flex;
+  font-size: 0.8239746086rem;
+  gap: 0.8rem;
+  margin-bottom: calc(var(--baseline) * 3);
+}
+.feed__author {
+  font-family: var(--menu-font);
+  font-variation-settings: "wght" var(--font-weight-bold);
+  text-decoration: none;
+}
+.feed__author-thumb {
+  border-radius: 50%;
+  height: 1.7rem;
+  margin-right: -0.2rem;
+  width: 1.7rem;
+}
+.feed__date {
+  color: var(--gray);
+  font-style: italic;
+}
+.feed__author + .feed__date::before {
+  content: "";
+  background: var(--light);
+  display: inline-block;
+  height: 1px;
+  margin-right: 4px;
+  width: 1rem;
+  vertical-align: middle;
+}
+.feed__readmore {
+  margin-top: calc(var(--baseline) * 4 + 0.25vw);
+}
+.feed__title {
+  margin-top: 0;
+}
+.feed--grid {
+  margin: 0;
+}
+@media all and (min-width: 37.5em) {
+  .feed--grid {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 0 3rem;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .feed--grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.feed--grid h2 {
+  margin-top: 0;
+}
+.feed--grid sup {
+  font-size: 1.066666667rem;
+  vertical-align: top;
+}
+.feed--grid li {
+  align-items: center;
+  list-style: none;
+  gap: 2rem;
+  padding: 0;
+}
+
+.content {
+  overflow: hidden;
+}
+.content__meta {
+  margin-top: calc(var(--baseline) * 4 + 0.25vw);
+  margin-bottom: 0;
+}
+.content__meta--centered {
+  justify-content: center;
+}
+.content__entry {
+  margin-top: calc(var(--baseline) * 6 + 1.5vw);
+  overflow-wrap: break-word;
+}
+.content__entry > :nth-child(1) {
+  margin-top: 0;
+}
+.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a) {
+  color: var(--link-color-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
+}
+.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):hover, .content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):active, .content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):focus {
+  color: var(--link-color);
+}
+.content__entry--nospace {
+  margin-top: 0;
+}
+.content__avatar-thumbs {
+  border-radius: 50%;
+  height: 4.5rem;
+  width: 4.5rem;
+}
+.content__footer {
+  margin-top: calc(var(--baseline) * 9 + 1vw);
+}
+.content__updated {
+  color: var(--gray);
+  font-size: 0.8789062495rem;
+  font-style: italic;
+}
+.content__actions {
+  align-items: baseline;
+  display: flex;
+  flex-basis: auto;
+  gap: 2rem;
+  justify-content: space-between;
+  margin-top: calc(var(--baseline) * 4 + 0.25vw);
+  position: relative;
+}
+.content__share {
+  flex-shrink: 0;
+}
+.content__share-button {
+  border-color: var(--light);
+}
+.content__share-popup {
+  background: var(--lighter);
+  border-radius: calc(var(--border-radius) * 4);
+  bottom: 140%;
+  display: none;
+  padding: 1rem 0.85rem;
+  position: absolute;
+  right: 0;
+  text-align: left;
+  z-index: 1;
+}
+.content__share-popup.is-visible {
+  -webkit-animation: share-popup 0.48s cubic-bezier(0.17, 0.67, 0.6, 1.34) backwards;
+          animation: share-popup 0.48s cubic-bezier(0.17, 0.67, 0.6, 1.34) backwards;
+  display: block;
+}
+@-webkit-keyframes share-popup {
+  from {
+    -webkit-transform: scale(0.9);
+            transform: scale(0.9);
+  }
+  to {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}
+@keyframes share-popup {
+  from {
+    -webkit-transform: scale(0.9);
+            transform: scale(0.9);
+  }
+  to {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}
+.content__share-popup > a {
+  border-radius: calc(var(--border-radius) * 3);
+  color: var(--text-color);
+  display: block;
+  font-family: var(--menu-font);
+  font-size: 0.8239746086rem;
+  padding: 0.4rem 0.8rem;
+}
+.content__share-popup > a:hover {
+  background: var(--page-bg);
+  color: var(--text-color);
+  text-decoration: none;
+}
+.content__share-popup > a > svg {
+  fill: var(--text-color);
+  display: inline-block;
+  height: 0.9rem;
+  margin-right: 0.5666666667rem;
+  pointer-events: none;
+  vertical-align: middle;
+  width: 0.9rem;
+}
+.content__tag {
+  margin: 0;
+  font-family: var(--menu-font);
+  font-size: 0.8239746086rem;
+}
+.content__tag > li {
+  display: inline-flex;
+  margin: 0.3rem 0.3rem 0.3rem 0;
+  padding: 0;
+}
+.content__tag > li > a {
+  border: 1px solid var(--light);
+  border-radius: calc(var(--border-radius) * 10);
+  color: var(--dark);
+  font-size: 0.7241964329rem;
+  font-variation-settings: "wght" var(--font-weight-normal);
+  padding: calc(var(--baseline) * 1) calc(var(--baseline) * 2.5);
+}
+.content__tag > li > a:hover {
+  border-color: var(--dark);
+}
+.content__bio {
+  display: flex;
+  margin: calc(var(--baseline) * 12 + 1vw) 0;
+}
+@media all and (min-width: 37.5em) {
+  .content__bio {
+    align-items: center;
+  }
+}
+@media all and (min-width: 37.5em) {
+  .content__bio::before {
+    content: "";
+    border-top: 1px solid var(--light);
+    height: 1px;
+    margin-right: 2rem;
+    width: 30%;
+  }
+}
+.bio__avatar {
+  border-radius: 50%;
+  flex-shrink: 0;
+  height: 2.5rem;
+  margin-right: 1.2rem;
+  width: 2.5rem;
+}
+@media all and (min-width: 37.5em) {
+  .bio__avatar {
+    height: 4rem;
+    margin-right: 2rem;
+    width: 4rem;
+  }
+}
+.bio__name {
+  margin: 0;
+}
+.bio__desc {
+  font-family: var(--body-font);
+  font-size: 0.8789062495rem;
+  line-height: 1.5;
+}
+.bio__desc > :nth-child(1) {
+  margin-top: calc(var(--baseline) * 2);
+}
+.bio__desc a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
+}
+.bio__desc a {
+  color: var(--link-color-hover);
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+}
+.bio__desc a:hover {
+  color: var(--link-color);
+}
+.bio__desc a:active {
+  color: var(--link-color);
+}
+.bio__desc a:focus {
+  outline: none;
+}
+
+.content__nav {
+  margin-top: calc(var(--baseline) * 16 + 1vw);
+}
+.content__nav-inner {
+  border-top: 1px solid var(--dark);
+  border-bottom: 1px solid var(--dark);
+  padding: calc(var(--baseline) * 16) 0;
+}
+@media all and (min-width: 37.5em) {
+  .content__nav-inner {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .content__nav-inner {
+    gap: 2rem;
+  }
+}
+@media all and (max-width: 37.4375em) {
+  .content__nav-prev + .content__nav-next {
+    margin-top: calc(var(--baseline) * 6 + 1vw);
+  }
+}
+@media all and (min-width: 37.5em) {
+  .content__nav-next {
+    margin-left: auto;
+    text-align: right;
+  }
+}
+.content__nav-link {
+  font-family: var(--heading-font);
+  font-variation-settings: "wght" var(--font-weight-bold);
+  font-style: italic;
+  height: 100%;
+  line-height: 1.5;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+@media all and (min-width: 37.5em) {
+  .content__nav-link {
+    gap: 2rem;
+  }
+}
+.content__nav-link > div {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+@media all and (min-width: 56.25em) {
+  .content__nav-link > div {
+    -webkit-line-clamp: 4;
+  }
+}
+.content__nav-link span {
+  color: var(--gray);
+  display: block;
+  font-size: 0.7724761953rem;
+  font-family: var(--menu-font);
+  font-style: normal;
+  font-variation-settings: "wght" var(--font-weight-normal);
+  margin-bottom: var(--baseline);
+}
+.content__nav-image {
+  flex: 1 0 4rem;
+  margin: 0;
+  height: 4rem;
+}
+@media all and (min-width: 37.5em) and (max-width: 56.1875em) {
+  .content__nav-image {
+    flex-basis: 6rem;
+    height: 6rem;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .content__nav-image {
+    flex-basis: 8rem;
+    height: 8rem;
+  }
+}
+.content__nav-image > img {
+  border-radius: calc(var(--border-radius) * 4);
+  display: block;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+.content__related {
+  background: var(--lighter);
+  margin-top: calc(var(--baseline) * 16 + 1vw);
+  padding: calc(var(--baseline) * 12 + 3vw) 0;
+}
+.related__title {
+  margin-top: 0;
+}
+
+.content__comments {
+  margin-top: calc(var(--baseline) * 9);
+  overflow: hidden;
+}
+
+.post__image:not(.post__image--wide):not(.post__image--full) {
+  display: inline-block;
+  margin-bottom: calc(var(--baseline) * 2 + 0.25vw);
+}
+.post__image a,
+.post__image img {
+  border-radius: calc(var(--border-radius) * 4);
+  display: inline-block;
+}
+.post__image > figcaption {
+  background-color: var(--page-bg);
+}
+.post__image--left {
+  float: left;
+  margin-right: 2rem;
+  max-width: 50%;
+}
+.post__image--right {
+  float: right;
+  margin-left: 2rem;
+  max-width: 50%;
+}
+.post__image--center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.post__image--wide {
+  display: block;
+}
+@media all and (min-width: 56.25em) {
+  .post__image--wide {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    padding: 0 var(--page-margin);
+    text-align: center;
+  }
+  .post__image--wide a,
+  .post__image--wide img {
+    display: block;
+    height: auto;
+    margin: auto;
+    max-width: var(--page-width);
+    width: 100%;
+  }
+}
+.post__image--full {
+  background-color: var(--lighter);
+  display: block;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  text-align: center;
+}
+.post__image--full a,
+.post__image--full img {
+  border-radius: 0;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+.post__video, .post__iframe {
+  display: block;
+  margin-top: calc(var(--baseline) * 6 + 0.5vw);
+  margin-bottom: calc(var(--baseline) * 6 + 0.5vw);
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+.post__video::before, .post__iframe::before {
+  display: block;
+  content: "";
+  padding-top: var(--embed-aspect-ratio);
+}
+.post__video iframe[height*="%"][width*="%"],
+.post__video video[height*="%"][width*="%"],
+.post__video iframe[height]:not([height*="%"])[width]:not([width*="%"]),
+.post__video video[height]:not([height*="%"])[width]:not([width*="%"]), .post__iframe iframe[height*="%"][width*="%"],
+.post__iframe video[height*="%"][width*="%"],
+.post__iframe iframe[height]:not([height*="%"])[width]:not([width*="%"]),
+.post__iframe video[height]:not([height*="%"])[width]:not([width*="%"]) {
+  border: none;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+.post__video:has(iframe:not([height]))::before, .post__video:has(iframe:not([width]))::before, .post__video:has(video:not([height]))::before, .post__video:has(video:not([width]))::before, .post__iframe:has(iframe:not([height]))::before, .post__iframe:has(iframe:not([width]))::before, .post__iframe:has(video:not([height]))::before, .post__iframe:has(video:not([width]))::before {
+  display: none;
+}
+.post__toc {
+  margin-top: calc(var(--baseline) * 6 + 0.5vw);
+}
+.post__toc h3 {
+  border-bottom: 1px solid var(--dark);
+  font-size: 1rem;
+  margin: 0;
+  padding-bottom: calc(var(--baseline) * 2 + 0.25vw);
+}
+.post__toc ul {
+  counter-reset: item;
+  list-style: decimal;
+  margin: calc(var(--baseline) * 3 + 0.25vw) 0 0 3ch;
+}
+.post__toc ul li {
+  counter-increment: item;
+  padding: 0;
+}
+.post__toc ul ul {
+  margin-top: 0;
+}
+.post__toc ul ul li {
+  display: block;
+}
+.post__toc ul ul li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -3ch;
+}
+
+.banner {
+  text-align: center;
+}
+.banner--after-content {
+  margin-top: calc(var(--baseline) * 9 + 1vw);
+}
+
+.page__desc a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
+}
+@media all and (min-width: 37.5em) {
+  .page--author__wrapper {
+    display: flex;
+    gap: 2rem;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .page--author__wrapper {
+    gap: 3rem;
+  }
+}
+.page--author__avatar {
+  border-radius: 50%;
+  height: calc(var(--baseline) * 10 + 2vw);
+  margin-top: calc(var(--baseline) * 6 + 1vw);
+  width: calc(var(--baseline) * 10 + 2vw);
+}
+.page--author__website {
+  margin-top: calc(var(--baseline) * 4 + 0.25vw);
+}
+.page--search form {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+}
+@media all and (max-width: 37.4375em) {
+  .page--search input {
+    margin-bottom: calc(var(--baseline) * 2);
+  }
+}
+@media all and (min-width: 20em) {
+  .page--search input {
+    flex: 1 0 auto;
+    margin-right: calc(var(--baseline) * 2);
+  }
+}
+@media all and (max-width: 37.4375em) {
+  .page--search button {
+    width: 100%;
+  }
+}
+
+.subpages__title {
+  border-top: 1px solid var(--light);
+  padding-top: calc(var(--baseline) * 6 + 0.5vw);
+}
+.subpages__list {
+  list-style: initial;
+  margin-left: 2ch;
+}
+.subpages__list ul {
+  list-style: initial;
+  margin: 0 0 0 2ch;
+}
+.subpages__list li {
+  padding-bottom: 0;
+}
+
+.readmore {
+  display: inline-block;
+  color: var(--gray);
+  font-size: 0.9374999997rem;
+  font-style: italic;
+  text-decoration: underline;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
+}
+
+.align-left {
+  text-align: left;
+}
+
+.align-right {
+  text-align: right;
+}
+
+.align-center {
+  text-align: center;
+}
+
+.align-justify {
+  text-align: justify;
+}
+
+.msg {
+  background-color: var(--lighter);
+  border-left: 3px solid var(--light);
+  font-size: 0.9374999997rem;
+  padding: calc(var(--baseline) * 4) calc(var(--baseline) * 6);
+  position: relative;
+}
+.msg--highlight {
+  border-left-color: var(--highlight-color);
+}
+.msg--info {
+  border-left-color: var(--info-color);
+}
+.msg--success {
+  border-left-color: var(--success-color);
+}
+.msg--warning {
+  border-left-color: var(--warning-color);
+}
+
+.ordered-list {
+  counter-reset: listCounter;
+}
+.ordered-list li {
+  counter-increment: listCounter;
+  list-style: none;
+  padding-left: 0.3rem;
+  position: relative;
+}
+.ordered-list li::before {
+  color: var(--color);
+  content: counter(listCounter, decimal-leading-zero) ".";
+  font-variation-settings: "wght" var(--font-weight-bold);
+  left: -2rem;
+  position: absolute;
+}
+
+.dropcap:first-letter {
+  color: var(--headings-color);
+  float: left;
+  font-size: 3.6355864383rem;
+  line-height: 0.7;
+  margin-right: 0.6rem;
+  padding: calc(var(--baseline) * 2) calc(var(--baseline) * 2) calc(var(--baseline) * 2) 0;
+}
+
+.pec-wrapper {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.pec-overlay {
+  align-items: center;
+  background-color: var(--lighter);
+  font-size: 14px;
+  display: none;
+  height: inherit;
+  justify-content: center;
+  line-height: 1.4;
+  padding: 1rem;
+  position: relative;
+  text-align: center;
+}
+@media all and (min-width: 37.5em) {
+  .pec-overlay {
+    font-size: 16px;
+    line-height: var(--line-height);
+    padding: 1rem 2rem;
+  }
+}
+.pec-overlay.is-active {
+  display: flex;
+}
+.pec-overlay-inner p {
+  margin: 0 0 1rem;
+}
+
+.pagination {
+  display: flex;
+  gap: calc(var(--baseline) * 2);
+  justify-content: center;
+  margin-top: calc(var(--baseline) * 12 + 1vw);
+}
+@media all and (min-width: 56.25em) {
+  .pagination {
+    margin-top: calc(var(--baseline) * 18 + 1vw);
+  }
+}
+
+/* Footer ------------------------ */
+.footer {
+  border-top: 1px solid var(--light);
+  font-size: 0.9374999997rem;
+  padding: calc(var(--baseline) * 9 + 1vw) 0 calc(var(--baseline) * 6 + 1vw);
+  margin: calc(var(--baseline) * 12 + 1vw) auto 0;
+  max-width: var(--page-width);
+  text-align: center;
+}
+.footer--glued {
+  border: none;
+  padding-top: 0;
+}
+.footer__nav ul {
+  list-style: none;
+  margin: 0;
+}
+.footer__nav ul li {
+  display: inline-block;
+  padding: var(--baseline) 0.5rem;
+}
+* + .footer__social {
+  margin-top: calc(var(--baseline) * 6 + 0.5vw);
+}
+.footer__social svg {
+  fill: var(--dark);
+  height: 1rem;
+  margin: 0 0.5rem;
+  -webkit-transition: all 0.12s linear 0s;
+  transition: all 0.12s linear 0s;
+  width: 1rem;
+}
+.footer__social svg:hover {
+  fill: var(--gray);
+}
+.footer__copyright {
+  font-size: 0.8239746086rem;
+  margin-top: var(--baseline);
+}
+.footer__copyright > *:first-child {
+  margin: 0;
+}
+.footer__bttop {
+  background: var(--page-bg);
+  bottom: calc(var(--baseline) * 5);
+  border-radius: 50%;
+  border-color: var(--light);
+  line-height: 1;
+  opacity: 0;
+  padding: calc(var(--baseline) * 2);
+  position: fixed;
+  right: 2rem;
+  text-align: center;
+  width: auto !important;
+  visibility: hidden;
+  z-index: 999;
+}
+@media all and (min-width: 56.25em) {
+  .footer__bttop {
+    bottom: calc(var(--baseline) * 10);
+  }
+}
+.footer__bttop:hover {
+  border-color: var(--dark);
+  opacity: 1;
+}
+.footer__bttop.is-visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+.gallery {
+  margin: calc(var(--baseline) * 6 + 1vw) calc(var(--gallery-gap) * -1);
+}
+@media all and (min-width: 20em) {
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery-wrapper--wide {
+    display: flex;
+    justify-content: center;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    padding: 0 var(--page-margin);
+  }
+  .gallery-wrapper--wide .gallery {
+    max-width: var(--page-width);
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery-wrapper--full {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    padding: 0 var(--page-margin);
+  }
+}
+@media all and (min-width: 20em) {
+  .gallery[data-columns="1"] .gallery__item {
+    flex: 1 0 100%;
+  }
+}
+@media all and (min-width: 30em) {
+  .gallery[data-columns="2"] .gallery__item {
+    flex: 1 0 50%;
+  }
+}
+@media all and (min-width: 37.5em) {
+  .gallery[data-columns="3"] .gallery__item {
+    flex: 1 0 33.333%;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery[data-columns="4"] .gallery__item {
+    flex: 0 1 25%;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery[data-columns="5"] .gallery__item {
+    flex: 0 1 20%;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery[data-columns="6"] .gallery__item {
+    flex: 0 1 16.666%;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery[data-columns="7"] .gallery__item {
+    flex: 1 0 14.285%;
+  }
+}
+@media all and (min-width: 56.25em) {
+  .gallery[data-columns="8"] .gallery__item {
+    flex: 1 0 12.5%;
+  }
+}
+.gallery__item {
+  margin: 0;
+  padding: var(--gallery-gap);
+  position: relative;
+}
+@media all and (min-width: 20em) {
+  .gallery__item {
+    flex: 1 0 50%;
+  }
+}
+@media all and (min-width: 30em) {
+  .gallery__item {
+    flex: 1 0 33.333%;
+  }
+}
+@media all and (min-width: 37.5em) {
+  .gallery__item {
+    flex: 1 0 25%;
+  }
+}
+.gallery__item a {
+  border-radius: calc(var(--border-radius) * 4);
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+.gallery__item a::after {
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(0, 0, 0, 0.4)), to(rgba(0, 0, 0, 0)));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%);
+  border-radius: inherit;
+  bottom: var(--gallery-gap);
+  content: "";
+  display: block;
+  opacity: 0;
+  left: var(--gallery-gap);
+  height: calc(100% - var(--gallery-gap) * 2);
+  position: absolute;
+  right: var(--gallery-gap);
+  top: var(--gallery-gap);
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+  width: calc(100% - var(--gallery-gap) * 2);
+}
+.gallery__item a:hover::after {
+  opacity: 1;
+}
+.gallery__item img {
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+.gallery__item figcaption {
+  bottom: 1.2rem;
+  color: var(--white);
+  left: 50%;
+  opacity: 0;
+  position: absolute;
+  text-align: center;
+  -webkit-transform: translate(-50%, 1.2rem);
+          transform: translate(-50%, 1.2rem);
+  -webkit-transition: all 0.24s ease-out;
+  transition: all 0.24s ease-out;
+}
+.gallery__item:hover figcaption {
+  opacity: 1;
+  -webkit-transform: translate(-50%, 0);
+          transform: translate(-50%, 0);
+} 
+         img[loading] {
+               opacity: 0;
+         }
+
+         img.is-loaded {
+               opacity: 1;
+               transition: opacity 1s cubic-bezier(0.215, 0.61, 0.355, 1); 
+         }<!DOCTYPE html>
+<html lang="en-gb" class="scroll-smooth">
+<head>
+<!-- ... existing code ... -->
+            "https://www.instagram.com/yoursownadvocate/",
+            "https://www.linkedin.com/in/mohammad-hamza-891200197"
+        ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: {
+                            950: '#040911',
+                            900: '#07101E',
+                            800: '#0D1B30',
+                            700: '#162844'
+                        },
+                        champagne: {
+                            200: '#EFE3C8',
+                            300: '#E2CE9F',
+                            400: '#D4B87C',
+                            500: '#C9A86A',
+                            600: '#A88649'
+                        },
+                        alabaster: {
+                            50: '#FAF8F5',
+                            100: '#F3EFEA',
+                            200: '#E6DFD5'
+                        }
+                    },
+                    fontFamily: {
+                        crest: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        .hairline-gold { border-color: rgba(201, 168, 106, 0.25); }
+        .hairline-gold-strong { border-color: rgba(201, 168, 106, 0.55); }
+        .blueprint-bg {
+            background-image: linear-gradient(to right, rgba(201, 168, 106, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(201, 168, 106, 0.05) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+        .reveal-up {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .reveal-up.is-hidden {
+            opacity: 0;
+            transform: translateY(18px);
+        }
+    </style>
+</head>
+<body class="bg-alabaster-50 text-slate-800 font-sans antialiased selection:bg-champagne-500 selection:text-obsidian-950">
+
+    <!-- Top Chambers Bar -->
+    <div class="bg-obsidian-950 text-slate-300 border-b hairline-gold text-[11px] tracking-[0.18em] uppercase">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-champagne-500 inline-block"></span>
+                <span>Primary Chambers: <strong class="text-champagne-400 font-semibold">Tis Hazari Court, Delhi</strong></span>
+            </div>
+            <div class="hidden sm:flex items-center gap-6">
+                <span>High Court of Delhi &bull; District Tribunals</span>
+                <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="text-champagne-400 hover:text-champagne-300 font-semibold transition">
+                    Direct Desk: +91 70489 23585
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="sticky top-0 z-40 bg-obsidian-900/95 backdrop-blur-md border-b hairline-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
+            <!-- Brand Crest -->
+            <a href="#top" class="flex items-center gap-3.5 group shrink-0">
+                <div class="w-11 h-11 border hairline-gold-strong bg-obsidian-950 flex items-center justify-center shrink-0 group-hover:border-champagne-400 transition">
+                    <svg class="w-6 h-6 text-champagne-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <path d="M12 3v18M5 7h14M5 7l-2.5 5.5a3 3 0 0 0 5 0L5 7zm14 0l-2.5 5.5a3 3 0 0 0 5 0L19 7zM8 21h8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-crest text-lg sm:text-xl lg:text-[22px] tracking-[0.16em] text-white font-semibold leading-none group-hover:text-champagne-300 transition-colors">
+                        TRUE LEGAL ART
+                    </span>
+                    <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-champagne-500 mt-1.5 font-medium">
+                        Chambers &amp; Litigation Practice
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden xl:flex items-center gap-6 text-[11px] uppercase tracking-[0.18em] text-slate-200 font-medium">
+                <a href="#top" class="text-champagne-400 hover:text-champagne-300 transition">Home</a>
+
+                <!-- Articles Dropdown -->
+                <div class="relative group py-6">
+                    <button type="button" class="flex items-center gap-1 hover:text-champagne-400 transition uppercase tracking-[0.18em]">
+                        <span>Articles</span>
+                        <span class="text-[9px] text-champagne-500">&#9662;</span>
+                    </button>
+                    <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-0 top-full w-56 bg-obsidian-950 border hairline-gold-strong shadow-2xl py-2 z-50">
+                        <a href="https://advocatehamza.in/tags/all/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">All Articles</a>
+                        <a href="https://advocatehamza.in/tags/matrimonial/" class="block px-4 py-2 text-[11px] text-champagne-400 font-semibold hover:bg-obsidian-800">Matrimonial Law</a>
+                        <a href="https://advocatehamza.in/tags/criminal/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Criminal Law</a>
+                        <a href="https://advocatehamza.in/tags/civil-laws/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Civil Laws</a>
+                        <a href="https://advocatehamza.in/tags/labour/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Labour Law</a>
+                        <a href="https://advocatehamza.in/tags/consumers/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Consumer Protection</a>
+                        <a href="https://advocatehamza.in/tags/constitituion/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Constitution</a>
+                        <a href="https://advocatehamza.in/tags/consumer/" target="_blank" rel="noopener" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Corporates</a>
+                        <a href="https://advocatehamza.in/tags/evidence/" class="block px-4 py-2 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Evidence</a>
+                    </div>
+                </div>
+
+                <!-- Legal Drafts Dropdown -->
+                <div class="relative group py-6">
+                    <button type="button" class="flex items-center gap-1 hover:text-champagne-400 transition uppercase tracking-[0.18em]">
+                        <span>Legal Drafts</span>
+                        <span class="text-[9px] text-champagne-500">&#9662;</span>
+                    </button>
+                    <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-0 top-full w-80 bg-obsidian-950 border hairline-gold-strong shadow-2xl py-2 z-50">
+                        <a href="https://drive.google.com/file/d/1LWgsnJLD_MNEThI9taL0NDweEdkAmvSr/view?usp=sharing" target="_blank" rel="noopener" class="block px-4 py-2.5 text-[11px] normal-case tracking-normal text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400 leading-relaxed">
+                            <strong class="text-champagne-400 uppercase tracking-wider block text-[10px]">English Compendium</strong>
+                            Legal Drafting &amp; Pleading (Judicial &amp; Non-Judicial)
+                        </a>
+                        <div class="border-t hairline-gold my-1"></div>
+                        <a href="https://drive.google.com/file/d/1A15YpCrN0BuPotxDwowIKRbpQGKtcJAx/view?usp=sharing" target="_blank" rel="noopener" class="block px-4 py-2.5 text-[11px] normal-case tracking-normal text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400 leading-relaxed">
+                            <strong class="text-champagne-400 uppercase tracking-wider block text-[10px]">Hindi Compendium</strong>
+                            Legal Drafting &amp; Pleading (Judicial &amp; Non-Judicial)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Judgments Dropdown -->
+                <div class="relative group py-6">
+                    <button type="button" class="flex items-center gap-1 hover:text-champagne-400 transition uppercase tracking-[0.18em]">
+                        <span>Judgments</span>
+                        <span class="text-[9px] text-champagne-500">&#9662;</span>
+                    </button>
+                    <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-0 top-full w-64 bg-obsidian-950 border hairline-gold-strong shadow-2xl py-2 z-50">
+                        <a href="https://advocatehamza.in/tags/constitutional-judgements/" class="block px-4 py-2.5 text-[11px] text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">
+                            Constitutional Judgments
+                        </a>
+                    </div>
+                </div>
+
+                <a href="https://advocatehamza.in/tags/daily-legal-news/" target="_blank" rel="noopener" class="hover:text-champagne-400 transition">Legal News</a>
+                <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener" class="hover:text-champagne-400 transition">Bare Acts</a>
+
+                <!-- E-Filing Mega Directory -->
+                <div class="relative group py-6">
+                    <button type="button" class="flex items-center gap-1 hover:text-champagne-400 transition uppercase tracking-[0.18em]">
+                        <span>E-Filing</span>
+                        <span class="text-[9px] text-champagne-500">&#9662;</span>
+                    </button>
+                    <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute right-0 top-full w-[640px] bg-obsidian-950 border hairline-gold-strong shadow-2xl p-5 z-50 grid grid-cols-3 gap-x-4 gap-y-1.5 text-[10px] tracking-[0.12em]">
+                        <a href="https://filing.ecourts.gov.in/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">District Courts</a>
+                        <a href="https://dhcefiling.nic.in/eFiling/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">High Court of Delhi</a>
+                        <a href="https://efiling.sci.gov.in/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Supreme Court</a>
+                        <a href="https://e-jagriti.gov.in/login" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Consumer Court</a>
+                        <a href="https://samadhan.labour.gov.in/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Industrial Dispute</a>
+                        <a href="https://efiling.nclt.gov.in/mainPage.drt" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">NCLT</a>
+                        <a href="https://efiling.nclat.gov.in/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">NCLAT</a>
+                        <a href="https://efiling.drt.gov.in/edrt/login.php" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">DRT / DRAT</a>
+                        <a href="https://efiling.cgat.gov.in/ecat/onlinefiling.php" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">CAT</a>
+                        <a href="https://itat.gov.in/efiling" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Income Tax Appellate</a>
+                        <a href="http://103.154.2.123/~armedforces/e-filing/user-login" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Armed Forces Tribunal</a>
+                        <a href="https://erevenuecourt.delhi.gov.in/EfileLogin.aspx" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">DM/SDM Court Delhi</a>
+                        <a href="https://ngtonline.nic.in/efiling/mainPage.drt" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">NGT</a>
+                        <a href="https://aptel.gov.in/en" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Appellate Electricity</a>
+                        <a href="https://cerc-efiling.gov.in/cerc/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">CERC</a>
+                        <a href="https://ipronline.ipindia.gov.in/epatentfiling/goForLogin/doLogin" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Intellectual Property</a>
+                        <a href="https://atfp.gov.in/" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">PMLA / SAFEMA</a>
+                        <a href="https://ipindiaonline.gov.in/trademarkefiling/user/frmLoginNew.aspx" target="_blank" rel="noopener" class="py-1.5 px-2 text-slate-300 hover:bg-obsidian-800 hover:text-champagne-400">Trade Mark</a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Action Controls (Search + Mobile Toggle) -->
+            <div class="flex items-center gap-3">
+                <button id="openSearchBtn" type="button" aria-label="Search Chambers Directory" class="flex items-center gap-2.5 px-3.5 py-2 border hairline-gold bg-obsidian-950/80 text-slate-300 hover:border-champagne-400 hover:text-champagne-300 text-xs transition">
+                    <svg class="w-4 h-4 text-champagne-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/>
+                    </svg>
+                    <span class="hidden sm:inline uppercase tracking-[0.15em] text-[10px]">Search</span>
+                    <kbd class="hidden md:inline text-[9px] px-1.5 py-0.5 bg-obsidian-800 text-champagne-400 border hairline-gold">Ctrl K</kbd>
+                </button>
+
+                <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="xl:hidden p-2.5 border hairline-gold text-champagne-400 hover:bg-obsidian-800 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenuDrawer" class="hidden xl:hidden bg-obsidian-950 border-t hairline-gold px-6 py-6 space-y-4 text-xs uppercase tracking-[0.18em] text-slate-200">
+            <a href="#top" class="block py-2 text-champagne-400">Home</a>
+            <a href="#philosophy" class="block py-2 hover:text-champagne-400">About The Firm</a>
+            <a href="#methodology" class="block py-2 hover:text-champagne-400">Methodology</a>
+            <a href="#expertise" class="block py-2 hover:text-champagne-400">Areas of Practice</a>
+            <a href="https://advocatehamza.in/tags/all/" class="block py-2 hover:text-champagne-400">Articles</a>
+            <a href="https://advocatehamza.in/tags/daily-legal-news/" target="_blank" rel="noopener" class="block py-2 hover:text-champagne-400">Legal News</a>
+            <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener" class="block py-2 hover:text-champagne-400">Bare Acts</a>
+            <a href="https://filing.ecourts.gov.in/" target="_blank" rel="noopener" class="block py-2 hover:text-champagne-400">E-Filing Portals</a>
+            <div class="pt-3 border-t hairline-gold">
+                <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="block text-center bg-champagne-500 text-obsidian-950 font-semibold py-3">
+                    Schedule Chambers Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 2. Luxury Architectural Hero Section -->
+        <section class="relative bg-obsidian-900 text-white overflow-hidden border-b hairline-gold-strong">
+            <div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image: url('https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=1950&q=80');"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-obsidian-950/90 via-obsidian-900/85 to-obsidian-950"></div>
+
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 pt-20 pb-16 sm:pt-28 sm:pb-24 text-center">
+                <div class="inline-flex items-center gap-3 px-4 py-1.5 border hairline-gold bg-obsidian-950/70 mb-8">
+                    <span class="w-1.5 h-1.5 bg-champagne-500"></span>
+                    <span class="text-[10px] sm:text-xs uppercase tracking-[0.3em] text-champagne-400 font-semibold">
+                        Chambers &amp; Litigation Practice &bull; Delhi
+                    </span>
+                    <span class="w-1.5 h-1.5 bg-champagne-500"></span>
+                </div>
+
+                <h1 class="font-editorial text-5xl sm:text-7xl lg:text-[88px] font-light tracking-tight leading-[1.03] text-white">
+                    True <span class="italic font-normal text-champagne-400">Legal</span> Art
+                </h1>
+
+                <div class="flex items-center justify-center gap-4 my-8">
+                    <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-r from-transparent to-champagne-500"></span>
+                    <span class="font-crest text-xs tracking-[0.28em] text-champagne-500 uppercase">Tis Hazari Court, Delhi</span>
+                    <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-l from-transparent to-champagne-500"></span>
+                </div>
+
+                <p class="font-editorial italic text-2xl sm:text-3xl lg:text-[34px] text-slate-200/95 font-normal max-w-3xl mx-auto leading-relaxed">
+                    "Relentless Advocacy at the Delhi High Court &amp; District Tribunals"
+                </p>
+
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="w-full sm:w-auto px-8 py-4 bg-champagne-500 hover:bg-champagne-400 text-obsidian-950 font-semibold text-xs uppercase tracking-[0.22em] transition">
+                        Consult Our Chambers &rarr;
+                    </a>
+                    <a href="#expertise" class="w-full sm:w-auto px-8 py-4 border hairline-gold-strong hover:bg-obsidian-800 text-champagne-300 font-medium text-xs uppercase tracking-[0.22em] transition">
+                        Explore Practice Areas
+                    </a>
+                </div>
+
+                <!-- 3-Column Architectural Credentials Strip -->
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 border hairline-gold bg-obsidian-950/85 text-left divide-y md:divide-y-0 md:divide-x divide-champagne-500/20">
+                    <div class="p-6 sm:p-7 flex items-start gap-4">
+                        <span class="font-crest text-xs text-champagne-500 tracking-[0.2em] mt-0.5">I.</span>
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-[0.24em] text-champagne-400 font-semibold">Primary Chambers</span>
+                            <span class="font-editorial text-xl sm:text-2xl text-white font-medium mt-1 block">Tis Hazari Court, Delhi</span>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-7 flex items-start gap-4">
+                        <span class="font-crest text-xs text-champagne-500 tracking-[0.2em] mt-0.5">II.</span>
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-[0.24em] text-champagne-400 font-semibold">Appellate Practice</span>
+                            <span class="font-editorial text-xl sm:text-2xl text-white font-medium mt-1 block">High Court of Delhi &amp; Tribunals</span>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-7 flex items-start gap-4">
+                        <span class="font-crest text-xs text-champagne-500 tracking-[0.2em] mt-0.5">III.</span>
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-[0.24em] text-champagne-400 font-semibold">Statutory Focus</span>
+                            <span class="font-editorial text-xl sm:text-2xl text-white font-medium mt-1 block">Matrimonial, BNS/BNSS &amp; Civil Law</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. The Philosophy & About the Firm (Asymmetric Editorial Spread) -->
+        <section id="philosophy" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-10 bg-alabaster-50">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+                    <!-- Left Sticky Editorial Chapter Column -->
+                    <div class="lg:col-span-4 lg:sticky lg:top-32 reveal-up">
+                        <div class="border-t border-b hairline-gold-strong py-5 mb-8">
+                            <span class="font-crest text-xs tracking-[0.28em] uppercase text-champagne-600 font-semibold block">
+                                01 / About The Firm
+                            </span>
+                        </div>
+
+                        <blockquote class="font-editorial italic text-2xl sm:text-3xl text-obsidian-900 leading-snug mb-6">
+                            "We do not merely argue briefs; we architect unshakeable legal narratives engineered to withstand rigorous judicial scrutiny."
+                        </blockquote>
+
+                        <div class="flex items-center gap-3 text-xs uppercase tracking-[0.2em] text-slate-500 mb-8">
+                            <span class="w-8 h-[1px] bg-champagne-600"></span>
+                            <span>True Legal Art</span>
+                        </div>
+
+                        <div class="bg-white border hairline-gold p-6 space-y-4">
+                            <span class="text-[10px] uppercase tracking-[0.24em] text-champagne-600 font-semibold block">Institutional Pillars</span>
+                            <ul class="space-y-3 text-xs text-slate-700 leading-relaxed">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-champagne-600 font-bold">&bull;</span>
+                                    <span>Dedicated Matrimonial, Criminal &amp; Civil Litigation Wings</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-champagne-600 font-bold">&bull;</span>
+                                    <span>Seamless command over legacy codes (IPC, CrPC, IEA) &amp; modern statutes (BNS, BNSS, BSA)</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-champagne-600 font-bold">&bull;</span>
+                                    <span>Strict client-attorney confidentiality &amp; bespoke pleading craftsmanship</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right Detailed Firm Description & Judicial Landscape Column -->
+                    <div class="lg:col-span-8 space-y-14 reveal-up">
+                        <div>
+                            <h2 class="font-editorial text-4xl sm:text-5xl lg:text-[54px] text-obsidian-900 font-normal leading-[1.12] mb-8">
+                                The Intersection of <span class="italic text-champagne-600">Strategy</span> and Statute
+                            </h2>
+
+                            <div class="space-y-6 text-slate-700 text-base sm:text-[17px] leading-[1.9] font-normal">
+                                <p>
+                                    <strong class="text-obsidian-900 font-semibold">True Legal Art</strong> is a premier, multi-disciplinary litigation practice and full-service law chambers anchored at <strong class="text-obsidian-900 font-semibold">Tis Hazari Court, Delhi</strong>, with an active appellate and constitutional practice before the <strong class="text-obsidian-900 font-semibold">High Court of Delhi</strong> and specialized tribunals across the National Capital Region. Founded on the principle that advocacy is both an exact science and a disciplined art, our firm unites seasoned courtroom litigators, meticulous legal researchers, and specialist drafting counsels under one roof.
+                                </p>
+                                <p>
+                                    The Indian legal framework is a dynamic and intricate web of statutes, judicial pronouncements, and procedural mandates. With the historic transition from legacy enactments (IPC, CrPC, and the Indian Evidence Act) to the new criminal codes (<strong class="text-obsidian-900 font-semibold">BNS, BNSS &amp; BSA</strong>), the litigation landscape demands an institution that is agile, deeply researched, and analytically precise. At <strong class="text-obsidian-900 font-semibold">True Legal Art</strong>, our practice is structured around collaborative case-building—combining granular statutory mastery with proactive foresight into judicial trends.
+                                </p>
+                                <p>
+                                    Every client who engages our chambers entrusts us with their family stability, personal liberty, reputation, or commercial livelihood. Recognizing that these are life-defining moments rather than mere case files, our firm rejects templated solutions. Whether navigating sensitive matrimonial disputes, defending complex criminal prosecutions, or safeguarding property and corporate rights, our team dissects every factual nuance to expose procedural lapses and evidentiary gaps—engineering bespoke legal strategies that protect rights and deliver decisive outcomes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Architectural Chambers Highlight Card: Judicial Landscape -->
+                        <div class="bg-alabaster-100 border hairline-gold-strong p-8 sm:p-11 relative">
+                            <div class="flex flex-wrap items-center justify-between gap-2 pb-5 mb-6 border-b hairline-gold">
+                                <span class="font-crest text-[11px] uppercase tracking-[0.25em] text-champagne-600 font-semibold">
+                                    02 / Judicial Landscape
+                                </span>
+                                <span class="text-xs uppercase tracking-[0.18em] text-obsidian-800 font-semibold">
+                                    Tis Hazari Court, Delhi &bull; Delhi High Court
+                                </span>
+                            </div>
+
+                            <h3 class="font-editorial text-3xl sm:text-4xl text-obsidian-900 font-medium mb-5">
+                                Judicial Landscape: From District to High Court
+                            </h3>
+
+                            <div class="space-y-4 text-slate-700 text-base leading-[1.85] mb-8">
+                                <p>
+                                    Our primary chambers operate from the historic <strong class="text-obsidian-900 font-semibold">Tis Hazari Court, Delhi</strong>, the nerve center of District and Family Court litigation in the capital. Simultaneously, our appellate division regularly appears before the <strong class="text-obsidian-900 font-semibold">Delhi High Court</strong> for writ petitions, criminal quashing, matrimonial appeals, and complex constitutional questions.
+                                </p>
+                                <p>
+                                    Understanding the distinct procedural hierarchy between Trial Courts (where primary evidence is led and witnesses are cross-examined) and Appellate Courts (where jurisdictional and statutory questions of law are argued) is vital. Our integrated chamber structure ensures every brief is built cleanly from the ground up, preserving critical points of law for higher judicial forums.
+                                </p>
+                            </div>
+
+                            <!-- Interactive Forum Hierarchy Visual Comparison -->
+                            <div class="border hairline-gold bg-alabaster-50">
+                                <div class="grid grid-cols-2 border-b hairline-gold">
+                                    <button type="button" data-forum="trial" class="forum-tab-btn active-forum-tab py-3.5 px-4 text-left sm:text-center text-[11px] uppercase tracking-[0.2em] font-semibold bg-obsidian-900 text-champagne-400 transition">
+                                        Trial &amp; Family Courts (Tis Hazari Court, Delhi)
+                                    </button>
+                                    <button type="button" data-forum="appellate" class="forum-tab-btn py-3.5 px-4 text-left sm:text-center text-[11px] uppercase tracking-[0.2em] font-semibold text-obsidian-800 hover:bg-alabaster-100 transition">
+                                        Appellate Forum (High Court of Delhi)
+                                    </button>
+                                </div>
+
+                                <div id="forumTrialPanel" class="p-6 sm:p-7 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Core Mandate</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Evidentiary Foundation</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Examination-in-chief, incisive cross-examination, and marking of primary documentary exhibits.</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Key Proceedings</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Matrimonial, Bails &amp; Suits</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Divorce, Sec. 144 BNSS Maintenance, DV Act, Regular/Anticipatory Bails, NI Act Sec. 138, and Civil Suits.</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Strategic Value</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Record Preservation</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Exposing procedural lapses at the threshold to build an unassailable trial record.</p>
+                                    </div>
+                                </div>
+
+                                <div id="forumAppellatePanel" class="hidden p-6 sm:p-7 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Core Mandate</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Questions of Law</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Constitutional remedies, jurisdictional errors, and appellate scrutiny of trial decrees.</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Key Proceedings</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Writs, Quashing &amp; Appeals</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Article 226/227 Writs, Section 528 BNSS / 482 CrPC FIR Quashing, Matrimonial &amp; Civil Appeals.</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-600 font-semibold block mb-1">Strategic Value</span>
+                                        <p class="font-editorial text-xl text-obsidian-900 font-semibold">Precedent Mastery</p>
+                                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Leveraging binding Supreme Court and High Court ratios to secure decisive relief.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Methodology: The Architecture of Victory -->
+        <section id="methodology" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-10 bg-obsidian-900 blueprint-bg text-white border-t border-b hairline-gold-strong">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-20 reveal-up">
+                    <span class="font-crest text-xs tracking-[0.3em] uppercase text-champagne-500 font-semibold block mb-3">
+                        03 / Methodology
+                    </span>
+                    <h2 class="font-editorial text-4xl sm:text-6xl font-light text-white">
+                        The Architecture of <span class="italic text-champagne-400">Victory</span>
+                    </h2>
+                    <div class="w-16 h-[1px] bg-champagne-500 mx-auto mt-6"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="reveal-up bg-obsidian-950/90 border hairline-gold p-9 sm:p-10 relative hover:border-champagne-400 transition">
+                        <span class="font-editorial italic text-6xl text-champagne-500/30 absolute top-6 right-8 select-none">I.</span>
+                        <span class="font-crest text-xs tracking-[0.25em] text-champagne-400 uppercase block mb-4">Phase I</span>
+                        <h3 class="font-editorial text-3xl text-white font-medium mb-4">Forensic Analysis</h3>
+                        <p class="text-slate-300 text-sm leading-[1.85] font-light">
+                            We do not merely read files; we dissect them. Every pleading, annexure, and statutory timeline is scrutinized to identify the 'First Point of Defense' before stepping into court.
+                        </p>
+                    </div>
+
+                    <div class="reveal-up bg-obsidian-950/90 border hairline-gold p-9 sm:p-10 relative hover:border-champagne-400 transition">
+                        <span class="font-editorial italic text-6xl text-champagne-500/30 absolute top-6 right-8 select-none">II.</span>
+                        <span class="font-crest text-xs tracking-[0.25em] text-champagne-400 uppercase block mb-4">Phase II</span>
+                        <h3 class="font-editorial text-3xl text-white font-medium mb-4">Strategic Blueprint</h3>
+                        <p class="text-slate-300 text-sm leading-[1.85] font-light">
+                            Drafting a bespoke legal roadmap. Our chambers anticipate the opposition's procedural moves and prepare counter-arguments grounded in Supreme Court precedents.
+                        </p>
+                    </div>
+
+                    <div class="reveal-up bg-obsidian-950/90 border hairline-gold p-9 sm:p-10 relative hover:border-champagne-400 transition">
+                        <span class="font-editorial italic text-6xl text-champagne-500/30 absolute top-6 right-8 select-none">III.</span>
+                        <span class="font-crest text-xs tracking-[0.25em] text-champagne-400 uppercase block mb-4">Phase III</span>
+                        <h3 class="font-editorial text-3xl text-white font-medium mb-4">Judicial Advocacy</h3>
+                        <p class="text-slate-300 text-sm leading-[1.85] font-light">
+                            Arguments that command attention. Whether in incisive cross-examination or final arguments, our representation is articulate, assertive, and authoritative.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Judicial Maxim Banner -->
+        <section class="relative py-20 px-4 bg-obsidian-950 text-center overflow-hidden border-b hairline-gold">
+            <div class="absolute inset-0 bg-cover bg-center opacity-20" style="background-image: url('https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=1950&q=80');"></div>
+            <div class="relative max-w-4xl mx-auto">
+                <p class="font-crest text-xs tracking-[0.3em] text-champagne-500 uppercase mb-4">Constitutional Ethos</p>
+                <h2 class="font-editorial italic text-3xl sm:text-5xl text-white font-normal leading-snug">
+                    "Justice Must Not Only Be Done, But Seen To Be Done"
+                </h2>
+            </div>
+        </section>
+
+        <!-- 6. Areas of Practice (Matrimonial #1 Priority) -->
+        <section id="expertise" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-10 bg-alabaster-50">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 pb-6 border-b hairline-gold">
+                    <div>
+                        <span class="font-crest text-xs tracking-[0.28em] uppercase text-champagne-600 font-semibold block mb-2">
+                            04 / Specialized Expertise
+                        </span>
+                        <h2 class="font-editorial text-4xl sm:text-6xl text-obsidian-900 font-normal">
+                            Areas of <span class="italic text-champagne-600">Practice</span>
+                        </h2>
+                    </div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-slate-500 mt-4 md:mt-0">
+                        Tis Hazari Court, Delhi &amp; High Court of Delhi
+                    </p>
+                </div>
+
+                <!-- Featured Priority Banner for #1 Practice Area: Family & Matrimonial Law -->
+                <div class="reveal-up bg-obsidian-900 text-white border hairline-gold-strong p-8 sm:p-11 mb-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8">
+                        <div class="inline-flex items-center gap-2.5 px-3 py-1 border hairline-gold bg-obsidian-950 mb-4">
+                            <span class="w-1.5 h-1.5 bg-champagne-500"></span>
+                            <span class="font-crest text-[10px] uppercase tracking-[0.25em] text-champagne-400 font-semibold">
+                                Primary Statutory Focus &bull; 01
+                            </span>
+                        </div>
+                        <h3 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] text-white font-normal leading-tight mb-4">
+                            Family &amp; <span class="italic text-champagne-400">Matrimonial</span> Litigation
+                        </h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-[1.85] font-light mb-5">
+                            Our flagship matrimonial division delivers discreet, empathetic, and resolute representation before Family Courts at Tis Hazari Court, Delhi and the High Court of Delhi. We handle contested and mutual-consent Divorce, Interim &amp; Permanent Maintenance (<strong class="text-champagne-300 font-medium">Section 144 BNSS / 125 CrPC</strong>), Child Custody &amp; Guardianship, Domestic Violence (PWDVA) proceedings, Section 498A / BNS Matrimonial Defence, Restitution of Conjugal Rights, and structured Mediation settlements.
+                        </p>
+                        <div class="flex flex-wrap gap-2 text-[10px] uppercase tracking-[0.18em] text-champagne-300">
+                            <span class="px-3 py-1 bg-obsidian-950 border hairline-gold">Divorce &amp; Annulment</span>
+                            <span class="px-3 py-1 bg-obsidian-950 border hairline-gold">Sec. 144 BNSS / 125 CrPC</span>
+                            <span class="px-3 py-1 bg-obsidian-950 border hairline-gold">Child Custody</span>
+                            <span class="px-3 py-1 bg-obsidian-950 border hairline-gold">DV Act &amp; 498A / BNS Defence</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-4 flex flex-col justify-between border-t lg:border-t-0 lg:border-l hairline-gold pt-6 lg:pt-0 lg:pl-8">
+                        <div class="mb-6">
+                            <span class="text-[10px] uppercase tracking-[0.24em] text-champagne-500 block mb-1.5">Dedicated Wing</span>
+                            <p class="font-editorial text-2xl text-white">Confidential Matrimonial Counsel</p>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">Strategic pre-litigation counseling, asset &amp; alimony structuring, and assertive courtroom advocacy.</p>
+                        </div>
+                        <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-champagne-500 hover:bg-champagne-400 text-obsidian-950 font-semibold px-6 py-3.5 text-xs uppercase tracking-[0.2em] transition">
+                            <span>Consult Matrimonial Wing</span>
+                            <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 01. Family & Matrimonial (Priority #1) -->
+                    <article class="reveal-up group bg-white border-2 border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col shadow-sm">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=01+Family+%26+Matrimonial'"
+                                 alt="Family and Matrimonial Law" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/85 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/95 border hairline-gold-strong px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                01 &bull; PRIORITY
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                Family &amp; Matrimonial
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Sensitive yet resolute representation in Divorce, Maintenance (Section 144 BNSS / 125 CrPC), Child Custody, Domestic Violence, and matrimonial criminal defence.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- 02. Criminal Defence -->
+                    <article class="reveal-up group bg-white border hairline-gold hover:border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=02+Criminal+Defence'"
+                                 alt="Criminal Defence" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/90 border hairline-gold px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                02
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                Criminal Defence
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Rigorous defense in Bails (Anticipatory &amp; Regular), FIR Quashing, and complex Trials under BNS, BNSS &amp; IPC regimes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- 03. Civil Litigation -->
+                    <article class="reveal-up group bg-white border hairline-gold hover:border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=03+Civil+Litigation'"
+                                 alt="Civil Litigation" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/90 border hairline-gold px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                03
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                Civil Litigation
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Strategic handling of Property Disputes, Recovery Suits, Injunctions, Specific Performance, and Contractual breaches.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- 04. NI Act (Cheque) -->
+                    <article class="reveal-up group bg-white border hairline-gold hover:border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=04+NI+Act+Section+138'"
+                                 alt="NI Act Section 138" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/90 border hairline-gold px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                04
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                NI Act (Cheque)
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Specialized prosecution and defense for criminal cases arising under Section 138 of the Negotiable Instruments Act.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- 05. Labour & Service -->
+                    <article class="reveal-up group bg-white border hairline-gold hover:border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=05+Labour+%26+Service'"
+                                 alt="Labour and Service" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/90 border hairline-gold px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                05
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                Labour &amp; Service
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Representing employees and workmen in Wrongful Termination, Gratuity claims, and Industrial Tribunal disputes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- 06. Consumer Protection -->
+                    <article class="reveal-up group bg-white border hairline-gold hover:border-champagne-600 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <div class="relative h-52 overflow-hidden bg-obsidian-900">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/800x450/07101E/C9A86A?text=06+Consumer+Protection'"
+                                 alt="Consumer Protection" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 bg-obsidian-950/90 border hairline-gold px-3 py-1 font-crest text-xs tracking-[0.2em] text-champagne-400">
+                                06
+                            </span>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="font-editorial text-2xl sm:text-[28px] text-obsidian-900 font-semibold mb-3 group-hover:text-champagne-600 transition-colors">
+                                Consumer Protection
+                            </h3>
+                            <div class="w-10 h-[1px] bg-champagne-500 mb-4"></div>
+                            <p class="text-slate-600 text-sm leading-[1.8]">
+                                Legal action against Unfair Trade Practices, Defective Goods, and service deficiency in Consumer Commissions.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Featured Legal Insights & Chambers Publications -->
+        <section class="py-24 px-4 sm:px-6 lg:px-10 bg-alabaster-100 border-t hairline-gold">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-12">
+                    <span class="font-crest text-xs tracking-[0.28em] uppercase text-champagne-600 font-semibold block mb-2">
+                        05 / Chambers Publications
+                    </span>
+                    <h2 class="font-editorial text-4xl sm:text-5xl text-obsidian-900 font-normal">
+                        Recent <span class="italic text-champagne-600">Jurisprudential</span> Commentary
+                    </h2>
+                </div>
+
+                <article class="bg-white border hairline-gold-strong grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+                    <div class="lg:col-span-5 bg-obsidian-900 relative min-h-[260px]">
+                        <img src="https://advocatehamza.in/media/posts/23/Gemini_Generated_Image_s4ve5rs4ve5rs4ve.png"
+                             onerror="this.src='https://placehold.co/900x600/07101E/C9A86A?text=True+Legal+Art+Commentary'"
+                             alt="Section 70 BNS and Section 376D IPC Commentary" class="w-full h-full object-cover">
+                    </div>
+                    <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
+                        <div class="flex flex-wrap items-center gap-3 text-[11px] uppercase tracking-[0.22em] text-champagne-600 font-semibold mb-4">
+                            <span>Featured Commentary</span>
+                            <span>&bull;</span>
+                            <a href="https://advocatehamza.in/authors/adv-mohd-hamza/" class="hover:underline">Editorial Board &bull; True Legal Art</a>
+                        </div>
+                        <h3 class="font-editorial text-2xl sm:text-4xl text-obsidian-900 font-semibold leading-snug mb-5">
+                            <a href="https://advocatehamza.in/can-a-woman-be-prosecuted-for-gang-rape-under-section-70-bns-and-section-376d-ipc.html" class="hover:text-champagne-600 transition">
+                                Can a Woman Be Prosecuted for Gang Rape Under Section 70 BNS and Section 376D IPC?
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-[1.85] mb-7">
+                            An analytical examination of statutory liability, judicial interpretation, and the transition from Section 376D of the Indian Penal Code to Section 70 of the Bharatiya Nyaya Sanhita (BNS).
+                        </p>
+                        <div>
+                            <a href="https://advocatehamza.in/can-a-woman-be-prosecuted-for-gang-rape-under-section-70-bns-and-section-376d-ipc.html" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-semibold text-obsidian-900 border-b border-champagne-600 pb-1 hover:text-champagne-600 transition">
+                                <span>Read Full Legal Analysis</span>
+                                <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 8. Consultation Call-To-Action -->
+        <section class="py-20 px-4 sm:px-6 lg:px-10 bg-obsidian-900 text-white border-t hairline-gold-strong">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                <div class="max-w-2xl">
+                    <span class="font-crest text-xs tracking-[0.28em] uppercase text-champagne-500 block mb-3">Direct Representation</span>
+                    <h2 class="font-editorial text-3xl sm:text-5xl font-light text-white leading-tight mb-4">
+                        Seek Precision Counsel at <span class="italic text-champagne-400">Tis Hazari Court, Delhi</span>
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base font-light leading-relaxed">
+                        Every legal matter demands bespoke preparation before the first appearance. Connect directly with the Chambers of <strong class="text-white font-medium">True Legal Art</strong> to discuss your case strategy.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto shrink-0">
+                    <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="px-8 py-4 bg-champagne-500 hover:bg-champagne-400 text-obsidian-950 font-semibold text-xs uppercase tracking-[0.2em] text-center transition">
+                        WhatsApp Chambers Desk
+                    </a>
+                    <a href="https://drive.google.com/file/d/1LWgsnJLD_MNEThI9taL0NDweEdkAmvSr/view?usp=sharing" target="_blank" rel="noopener" class="px-8 py-4 border hairline-gold-strong hover:bg-obsidian-800 text-champagne-300 font-medium text-xs uppercase tracking-[0.2em] text-center transition">
+                        Legal Drafting Repository
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. Luxury Chambers Footer -->
+    <footer class="bg-obsidian-950 text-slate-300 pt-20 pb-12 px-4 sm:px-6 lg:px-10 border-t hairline-gold-strong">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <!-- Column 1: Brand & Address -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-9 h-9 border hairline-gold-strong flex items-center justify-center text-champagne-500">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 3v18M5 7h14M5 7l-2.5 5.5a3 3 0 0 0 5 0L5 7zm14 0l-2.5 5.5a3 3 0 0 0 5 0L19 7zM8 21h8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-crest text-base tracking-[0.18em] text-white font-semibold block">TRUE LEGAL ART</span>
+                            <span class="text-[10px] uppercase tracking-[0.22em] text-champagne-500">Chambers &amp; Litigation Practice</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-[1.85] mb-5">
+                        A multi-disciplinary litigation firm delivering intellectual rigor, strategic precision, and fearless courtroom advocacy across the High Court of Delhi and District Tribunals.
+                    </p>
+                    <div class="border-l-2 border-champagne-500 pl-3.5 py-1 text-xs">
+                        <span class="text-[10px] uppercase tracking-[0.2em] text-champagne-500 block">Chambers Address</span>
+                        <span class="text-white font-medium mt-0.5 block">Tis Hazari Court, Delhi</span>
+                    </div>
+                </div>
+
+                <!-- Column 2: Practice Areas -->
+                <div>
+                    <h4 class="font-crest text-xs tracking-[0.24em] uppercase text-champagne-400 font-semibold mb-5 pb-2.5 border-b hairline-gold">
+                        Practice Areas
+                    </h4>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li><a href="#expertise" class="text-champagne-300 hover:text-champagne-200 font-medium transition">Family &amp; Matrimonial Law (Priority)</a></li>
+                        <li><a href="#expertise" class="hover:text-champagne-300 transition">Criminal Defence (BNS &amp; IPC)</a></li>
+                        <li><a href="#expertise" class="hover:text-champagne-300 transition">Civil Litigation &amp; Property</a></li>
+                        <li><a href="#expertise" class="hover:text-champagne-300 transition">NI Act — Section 138</a></li>
+                        <li><a href="#expertise" class="hover:text-champagne-300 transition">Labour &amp; Service Tribunals</a></li>
+                        <li><a href="#expertise" class="hover:text-champagne-300 transition">Consumer Protection</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Legal Resources -->
+                <div>
+                    <h4 class="font-crest text-xs tracking-[0.24em] uppercase text-champagne-400 font-semibold mb-5 pb-2.5 border-b hairline-gold">
+                        Legal Resources
+                    </h4>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li><a href="https://advocatehamza.in/tags/all/" class="hover:text-champagne-300 transition">Legal Articles &amp; Commentary</a></li>
+                        <li><a href="https://advocatehamza.in/tags/constitutional-judgements/" class="hover:text-champagne-300 transition">Constitutional Judgments</a></li>
+                        <li><a href="https://drive.google.com/file/d/1LWgsnJLD_MNEThI9taL0NDweEdkAmvSr/view?usp=sharing" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">Legal Drafts (English)</a></li>
+                        <li><a href="https://drive.google.com/file/d/1A15YpCrN0BuPotxDwowIKRbpQGKtcJAx/view?usp=sharing" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">Legal Drafts (Hindi)</a></li>
+                        <li><a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">India Code Bare Acts</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Connect & E-Filing -->
+                <div>
+                    <h4 class="font-crest text-xs tracking-[0.24em] uppercase text-champagne-400 font-semibold mb-5 pb-2.5 border-b hairline-gold">
+                        Chambers Desk
+                    </h4>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li>
+                            <a href="https://api.whatsapp.com/send/?phone=917048923585&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">
+                                WhatsApp: +91 70489 23585
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://filing.ecourts.gov.in/" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">
+                                District Courts E-Filing
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://dhcefiling.nic.in/eFiling/" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">
+                                Delhi High Court E-Filing
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/yoursownadvocate/" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">
+                                Instagram — Chambers Updates
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/mohammad-hamza-891200197" target="_blank" rel="noopener" class="hover:text-champagne-300 transition">
+                                LinkedIn — True Legal Art Chambers
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bar Council of India Compliant Disclaimer -->
+            <div class="mt-14 pt-8 border-t hairline-gold text-[11px] text-slate-500 space-y-4 leading-relaxed">
+                <p>
+                    <strong class="text-slate-400 uppercase tracking-wider">Bar Council Disclaimer:</strong> As per the rules of the Bar Council of India, advocates are not permitted to solicit work and advertise. By accessing this website (<span class="text-slate-400">True Legal Art</span>), the user acknowledges that the information provided herein is solely for informational purposes and legal awareness at the user's specific request, and does not constitute advertisement, personal communication, solicitation, or inducement of any sort whatsoever.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-between items-center gap-2 pt-2 text-slate-400">
+                    <p>&copy; <span id="footerYear">2026</span> True Legal Art — Chambers &amp; Litigation Practice. All Rights Reserved.</p>
+                    <p class="uppercase tracking-[0.18em] text-[10px] text-champagne-500">Tis Hazari Court, Delhi</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div id="searchModal" class="hidden fixed inset-0 z-50 bg-obsidian-950/85 backdrop-blur-sm flex items-start justify-center pt-20 px-4">
+        <div class="bg-obsidian-900 border hairline-gold-strong w-full max-w-2xl shadow-2xl overflow-hidden">
+            <div class="flex items-center gap-3 px-5 py-4 border-b hairline-gold">
+                <svg class="w-5 h-5 text-champagne-500 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/>
+                </svg>
+                <input id="searchInput" type="text" placeholder="Search practice areas, BNS/BNSS, Matrimonial, E-Filing portals..." class="w-full bg-transparent text-white placeholder-slate-400 text-sm focus:outline-none">
+                <button id="closeSearchBtn" type="button" class="text-xs uppercase tracking-widest text-slate-400 hover:text-champagne-400 px-2 py-1 border hairline-gold">
+                    ESC
+                </button>
+            </div>
+            <div id="searchResults" class="max-h-80 overflow-y-auto divide-y divide-champagne-500/15"></div>
+        </div>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+            if (mobileMenuBtn && mobileMenuDrawer) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    mobileMenuDrawer.classList.toggle('hidden');
+                });
+            }
+
+            // Forum Hierarchy Interactive Tabs
+            const forumButtons = document.querySelectorAll('.forum-tab-btn');
+            const trialPanel = document.getElementById('forumTrialPanel');
+            const appellatePanel = document.getElementById('forumAppellatePanel');
+
+            forumButtons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const target = btn.getAttribute('data-forum');
+                    forumButtons.forEach(function (b) {
+                        b.classList.remove('bg-obsidian-900', 'text-champagne-400');
+                        b.classList.add('text-obsidian-800');
+                    });
+                    btn.classList.add('bg-obsidian-900', 'text-champagne-400');
+                    btn.classList.remove('text-obsidian-800');
+
+                    if (target === 'trial') {
+                        trialPanel.classList.remove('hidden');
+                        appellatePanel.classList.add('hidden');
+                    } else {
+                        appellatePanel.classList.remove('hidden');
+                        trialPanel.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Chambers Directory Search Modal
+            const directoryItems = [
+                { title: '01. Family & Matrimonial — Divorce, Sec. 144 BNSS / 125 CrPC, Custody & DV Act (Priority)', url: '#expertise', tag: 'Priority' },
+                { title: '02. Criminal Defence — Bails, FIR Quashing & Trials (BNS, BNSS & IPC)', url: '#expertise', tag: 'Practice' },
+                { title: '03. Civil Litigation — Property Disputes, Recovery & Injunctions', url: '#expertise', tag: 'Practice' },
+                { title: '04. NI Act — Section 138 Cheque Dishonour Cases', url: '#expertise', tag: 'Practice' },
+                { title: '05. Labour & Service — Wrongful Termination & Industrial Disputes', url: '#expertise', tag: 'Practice' },
+                { title: '06. Consumer Protection — Unfair Trade Practices & Service Deficiency', url: '#expertise', tag: 'Practice' },
+                { title: 'Can a Woman Be Prosecuted for Gang Rape Under Section 70 BNS and Section 376D IPC?', url: 'https://advocatehamza.in/can-a-woman-be-prosecuted-for-gang-rape-under-section-70-bns-and-section-376d-ipc.html', tag: 'Article' },
+                { title: 'Legal Drafting & Pleading Compendium (English)', url: 'https://drive.google.com/file/d/1LWgsnJLD_MNEThI9taL0NDweEdkAmvSr/view?usp=sharing', tag: 'Drafts' },
+                { title: 'Legal Drafting & Pleading Compendium (Hindi)', url: 'https://drive.google.com/file/d/1A15YpCrN0BuPotxDwowIKRbpQGKtcJAx/view?usp=sharing', tag: 'Drafts' },
+                { title: 'High Court of Delhi E-Filing Portal', url: 'https://dhcefiling.nic.in/eFiling/', tag: 'E-Filing' },
+                { title: 'District Courts (Tis Hazari Court, Delhi) E-Filing Portal', url: 'https://filing.ecourts.gov.in/', tag: 'E-Filing' },
+                { title: 'Supreme Court of India E-Filing Portal', url: 'https://efiling.sci.gov.in/', tag: 'E-Filing' },
+                { title: 'India Code — Official Bare Acts Repository', url: 'https://www.indiacode.nic.in/', tag: 'Statutes' }
+            ];
+
+            const searchModal = document.getElementById('searchModal');
+            const openSearchBtn = document.getElementById('openSearchBtn');
+            const closeSearchBtn = document.getElementById('closeSearchBtn');
+            const searchInput = document.getElementById('searchInput');
+            const searchResults = document.getElementById('searchResults');
+
+            function renderSearchResults(query) {
+                const q = (query || '').trim().toLowerCase();
+                const filtered = directoryItems.filter(function (item) {
+                    return item.title.toLowerCase().includes(q) || item.tag.toLowerCase().includes(q);
+                });
+
+                if (filtered.length === 0) {
+                    searchResults.innerHTML = '<div class="p-6 text-center text-xs text-slate-400">No matching chambers resources found.</div>';
+                    return;
+                }
+
+                searchResults.innerHTML = filtered.map(function (item) {
+                    const isExternal = item.url.startsWith('http');
+                    const targetAttr = isExternal ? ' target="_blank" rel="noopener"' : '';
+                    return '<a href="' + item.url + '"' + targetAttr + ' class="search-result-link flex items-center justify-between gap-4 px-5 py-3.5 hover:bg-obsidian-800 transition">' +
+                        '<span class="text-xs sm:text-sm text-slate-200">' + item.title + '</span>' +
+                        '<span class="text-[10px] uppercase tracking-widest px-2 py-0.5 border hairline-gold text-champagne-400 shrink-0">' + item.tag + '</span>' +
+                    '</a>';
+                }).join('');
+
+                document.querySelectorAll('.search-result-link').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        searchModal.classList.add('hidden');
+                    });
+                });
+            }
+
+            function openSearch() {
+                searchModal.classList.remove('hidden');
+                searchInput.value = '';
+                renderSearchResults('');
+                setTimeout(function () { searchInput.focus(); }, 50);
+            }
+
+            function closeSearch() {
+                searchModal.classList.add('hidden');
+            }
+
+            if (openSearchBtn) openSearchBtn.addEventListener('click', openSearch);
+            if (closeSearchBtn) closeSearchBtn.addEventListener('click', closeSearch);
+            if (searchInput) {
+                searchInput.addEventListener('input', function (e) {
+                    renderSearchResults(e.target.value);
+                });
+            }
+
+            if (searchModal) {
+                searchModal.addEventListener('click', function (e) {
+                    if (e.target === searchModal) closeSearch();
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+                    e.preventDefault();
+                    openSearch();
+                } else if (e.key === 'Escape' && searchModal && !searchModal.classList.contains('hidden')) {
+                    closeSearch();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
