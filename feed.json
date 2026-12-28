@@ -5,23 +5,10 @@
     "home_page_url": "https://truelegalart.com",
     "feed_url": "https://truelegalart.com/feed.json",
     "user_comment": "",
+    "icon": "https://truelegalart.com/media/website/Gemini_Generated_Image_5f9729ee3c4f7b34-2.png",
     "author": {
         "name": "advocate hamza"
     },
     "items": [
-        {
-            "id": "https://truelegalart.com/dfsdfs.html",
-            "url": "https://truelegalart.com/dfsdfs.html",
-            "title": "dfsdfs",
-            "summary": "fdgdd",
-            "content_html": "<p>fdgdd</p>",
-            "author": {
-                "name": "advocate hamza"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-28T17:05:00+05:30",
-            "date_modified": "2026-12-28T17:05:00+05:30"
-        }
     ]
 }
