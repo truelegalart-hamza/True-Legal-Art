@@ -1,10 +1,10 @@
     
     :root {
       --page-margin:        6vw;
-      --page-width:         96rem;
+      --page-width:         66rem;
       --entry-width:        49rem; 
       --navbar-height:      4.4rem; 
-      --border-radius:      3px;
+      --border-radius:      0px;
       --baseline:           0.28333rem;
       --gallery-gap:        calc(var(--baseline) * 1.5); 
       --body-font:          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
@@ -49,7 +49,7 @@
   } 
       @media all and (min-width: 56.25em) {
         :root {
-          --navbar-height: 6rem;
+          --navbar-height: 10rem;
         }
       } 
    
