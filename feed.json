@@ -11,6 +11,20 @@
     },
     "items": [
         {
+            "id": "https://truelegalart.com/about-us.html",
+            "url": "https://truelegalart.com/about-us.html",
+            "title": "ABOUT US",
+            "summary": "EYUDUSHDA",
+            "content_html": "<p>EYUDUSHDA</p>",
+            "author": {
+                "name": "advocate hamza"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-31T20:38:03+05:30",
+            "date_modified": "2026-12-31T20:38:03+05:30"
+        },
+        {
             "id": "https://truelegalart.com/dfsdfs.html",
             "url": "https://truelegalart.com/dfsdfs.html",
             "title": "dfsdfs",
