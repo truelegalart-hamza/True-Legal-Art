@@ -2280,4 +2280,38 @@ textarea {
          img.is-loaded {
                opacity: 1;
                transition: opacity 1s cubic-bezier(0.215, 0.61, 0.355, 1); 
-         }
+         }@keyframes tlaFadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes tlaZoomIn {
+  from { opacity: 0; transform: scale(0.985) translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes tlaFloatPulse {
+  0%, 100% { box-shadow: 0 8px 20px rgba(19, 16, 54, 0.22), 0 0 0 0 rgba(251, 191, 36, 0.35); }
+  50% { box-shadow: 0 12px 26px rgba(19, 16, 54, 0.3), 0 0 0 7px rgba(251, 191, 36, 0); }
+}
+
+.tla-reveal { animation: tlaFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.tla-reveal-zoom { animation: tlaZoomIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.tla-stagger-item {
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.tla-stagger-item:hover {
+  transform: translateY(-4px);
+  border-color: #0D9488 !important;
+  box-shadow: 0 12px 24px rgba(19, 16, 54, 0.1);
+}
+
+.tla-img-wrap img.tla-img-zoom { transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
+.tla-img-wrap:hover img.tla-img-zoom { transform: scale(1.04); }
+
+.tla-wa-btn {
+  animation: tlaFloatPulse 3.2s ease-in-out infinite;
+  transition: transform 0.25s ease;
+}
+.tla-wa-btn:hover { transform: translateY(-2px) scale(1.02); }
