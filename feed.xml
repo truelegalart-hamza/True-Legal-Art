@@ -3,7 +3,7 @@
     <title>True legal art</title>
     <link href="https://truelegalart.com/feed.xml" rel="self" />
     <link href="https://truelegalart.com" />
-    <updated>2026-12-31T21:18:28+05:30</updated>
+    <updated>2027-01-01T14:30:52+05:30</updated>
     <author>
         <name>advocate hamza</name>
     </author>
@@ -16,15 +16,18 @@
         </author>
         <link href="https://truelegalart.com/about-us.html"/>
         <id>https://truelegalart.com/about-us.html</id>
+        <media:content url="https://truelegalart.com/media/posts/5/Gemini_Generated_Image_64aff2f8e34c1ec0.png" medium="image" />
 
         <updated>2026-12-31T21:10:52+05:30</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://truelegalart.com/media/posts/5/Gemini_Generated_Image_64aff2f8e34c1ec0.png" alt="" />
                     True Legal Art • Institutional Profile Law, when viewed solely through the cold ink of bare acts and bound law reports, often appears to be an abstract architecture of clauses, provisos, illustrations, and procedural deadlines. Yet the moment a citizen crosses the threshold of a&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://truelegalart.com/media/posts/5/Gemini_Generated_Image_64aff2f8e34c1ec0.png" class="type:primaryImage" alt="" /></p>
                 <div style="font-family: 'Merriweather', Georgia, serif; margin: 0; padding: 0; color: #2c3e50; line-height: 1.85; background-color: #fdfdfd;"><!-- Header Banner -->
 <div style="background: linear-gradient(135deg, #131036 0%, #1e1b4b 100%); color: #ffffff; padding: 64px 24px; text-align: center; border-bottom: 6px solid #d97706;">
 <div style="max-width: 960px; margin: 0 auto;">
