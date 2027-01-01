@@ -2456,55 +2456,48 @@ body.tags-list .hero p {
   display: none !important;
 }
 
-/* Mobile responsiveness fixes for truelegalart.com */
+/* Mobile responsiveness fixes (safe for touch scrolling) */
 @media (max-width: 768px) {
-  html,
   body {
-    max-width: 100% !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
   }
 
-  /* Prevent custom HTML cards/banners from overflowing horizontally */
+  /* Keep hero cards and all inner blocks inside the phone width */
   main,
   article,
   section,
-  .post__entry,
-  .page__content,
-  [class*="tla-"],
-  [style*="min-width"] {
+  div[style*="padding"],
+  div[style*="background"] {
     max-width: 100% !important;
     box-sizing: border-box !important;
   }
 
-  /* Keep badges/pills inside their dark hero card */
-  .post__entry div,
-  .post__entry span,
-  .page__content div,
-  .page__content span {
-    max-width: 100% !important;
-    box-sizing: border-box !important;
+  /* Reduce oversized inline hero padding so text has breathing room */
+  div[style*="padding: 4"],
+  div[style*="padding: 5"],
+  div[style*="padding: 6"] {
+    padding: 20px 16px !important;
+  }
+
+  /* Override inline font-size on huge hero headings */
+  h1,
+  h1[style] {
+    font-size: 30px !important;
+    line-height: 1.2 !important;
     overflow-wrap: break-word !important;
     word-wrap: break-word !important;
   }
 
-  /* Scale down oversized hero headlines so words don't clip */
-  .post__entry h1,
-  .page__content h1,
-  .hero h1 {
-    font-size: clamp(1.85rem, 7.5vw, 2.6rem) !important;
-    line-height: 1.15 !important;
+  /* Allow pills/badges like "BAR COUNCIL OF DELHI..." to wrap inside the card */
+  span[style*="border"],
+  div[style*="border-radius"] {
+    max-width: 100% !important;
+    white-space: normal !important;
     word-break: break-word !important;
+    box-sizing: border-box !important;
   }
 
-  /* Comfortable mobile padding and readable body copy */
-  .post__entry p,
-  .page__content p {
-    font-size: 1rem !important;
-    line-height: 1.65 !important;
-    overflow-wrap: break-word !important;
-  }
-
-  /* Keep header controls from colliding on narrow screens */
+  /* Keep header controls neatly spaced */
   .header,
   .navbar,
   .top-bar {
