@@ -3,12 +3,32 @@
     <title>True legal art</title>
     <link href="https://truelegalart.com/feed.xml" rel="self" />
     <link href="https://truelegalart.com" />
-    <updated>2027-01-01T14:30:52+05:30</updated>
+    <updated>2027-01-01T15:43:14+05:30</updated>
     <author>
         <name>advocate hamza</name>
     </author>
     <id>https://truelegalart.com</id>
 
+    <entry>
+        <title>married</title>
+        <author>
+            <name>advocate hamza</name>
+        </author>
+        <link href="https://truelegalart.com/married.html"/>
+        <id>https://truelegalart.com/married.html</id>
+
+        <updated>2027-01-01T15:41:51+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    married
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>married</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>INTRODUCTION OF TRUE LEGAL ART</title>
         <author>

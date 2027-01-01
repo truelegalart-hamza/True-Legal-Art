@@ -2280,38 +2280,84 @@ textarea {
          img.is-loaded {
                opacity: 1;
                transition: opacity 1s cubic-bezier(0.215, 0.61, 0.355, 1); 
-         }@keyframes tlaFadeUp {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: translateY(0); }
+         }/* Scroll progress bar */
+#tla-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 4px;
+  background: linear-gradient(90deg, #1E1B4B 0%, #0D9488 55%, #F59E0B 100%);
+  z-index: 9999;
+  transition: width 0.12s ease-out;
+  pointer-events: none;
 }
 
-@keyframes tlaZoomIn {
-  from { opacity: 0; transform: scale(0.985) translateY(14px); }
-  to { opacity: 1; transform: none; }
+/* Base reveal states */
+.tla-reveal,
+.tla-reveal-zoom,
+.tla-stagger-item {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@keyframes tlaFloatPulse {
-  0%, 100% { box-shadow: 0 8px 20px rgba(19, 16, 54, 0.22), 0 0 0 0 rgba(251, 191, 36, 0.35); }
-  50% { box-shadow: 0 12px 26px rgba(19, 16, 54, 0.3), 0 0 0 7px rgba(251, 191, 36, 0); }
+.tla-reveal {
+  transform: translateY(24px);
 }
 
-.tla-reveal { animation: tlaFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
-.tla-reveal-zoom { animation: tlaZoomIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.tla-reveal-zoom {
+  transform: translateY(18px) scale(0.985);
+}
 
 .tla-stagger-item {
-  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
-}
-.tla-stagger-item:hover {
-  transform: translateY(-4px);
-  border-color: #0D9488 !important;
-  box-shadow: 0 12px 24px rgba(19, 16, 54, 0.1);
+  transform: translateY(16px);
 }
 
-.tla-img-wrap img.tla-img-zoom { transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
-.tla-img-wrap:hover img.tla-img-zoom { transform: scale(1.04); }
-
-.tla-wa-btn {
-  animation: tlaFloatPulse 3.2s ease-in-out infinite;
-  transition: transform 0.25s ease;
+/* Active states triggered by IntersectionObserver */
+.tla-reveal.is-visible,
+.tla-reveal-zoom.is-visible,
+.tla-stagger-item.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
 }
-.tla-wa-btn:hover { transform: translateY(-2px) scale(1.02); }
+
+/* Benchmark & practice-focus bars */
+.tla-bar-fill {
+  width: 0% !important;
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.is-visible .tla-bar-fill,
+.tla-bar-fill.is-visible {
+  width: var(--tla-target-width, 100%) !important;
+}
+
+/* Subtle image hover polish */
+.tla-img-zoom {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tla-img-wrap:hover .tla-img-zoom {
+  transform: scale(1.03);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .tla-reveal,
+  .tla-reveal-zoom,
+  .tla-stagger-item,
+  .tla-bar-fill,
+  .tla-img-zoom,
+  #tla-scroll-progress {
+    transition: none !important;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .tla-bar-fill {
+    width: var(--tla-target-width, 100%) !important;
+  }
+}
