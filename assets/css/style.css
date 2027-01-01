@@ -2361,3 +2361,97 @@ textarea {
     width: var(--tla-target-width, 100%) !important;
   }
 }
+
+/* Scroll progress bar */
+#tla-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 4px;
+  background: linear-gradient(90deg, #1E1B4B 0%, #0D9488 55%, #F59E0B 100%);
+  z-index: 9999;
+  transition: width 0.12s ease-out;
+  pointer-events: none;
+}
+
+/* Base reveal states */
+.tla-reveal,
+.tla-reveal-zoom,
+.tla-stagger-item {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tla-reveal {
+  transform: translateY(24px);
+}
+
+.tla-reveal-zoom {
+  transform: translateY(18px) scale(0.985);
+}
+
+.tla-stagger-item {
+  transform: translateY(16px);
+}
+
+/* Active states triggered by IntersectionObserver */
+.tla-reveal.is-visible,
+.tla-reveal-zoom.is-visible,
+.tla-stagger-item.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Benchmark & practice-focus bars */
+.tla-bar-fill {
+  width: 0% !important;
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.is-visible .tla-bar-fill,
+.tla-bar-fill.is-visible {
+  width: var(--tla-target-width, 100%) !important;
+}
+
+/* Subtle image hover polish */
+.tla-img-zoom {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tla-img-wrap:hover .tla-img-zoom {
+  transform: scale(1.03);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .tla-reveal,
+  .tla-reveal-zoom,
+  .tla-stagger-item,
+  .tla-bar-fill,
+  .tla-img-zoom,
+  #tla-scroll-progress {
+    transition: none !important;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .tla-bar-fill {
+    width: var(--tla-target-width, 100%) !important;
+  }
+}
+
+/* Hide the "Tags" heading AND the "Collection of all X tags" sentence on the Tags page only */
+.page--tags .hero h1,
+.page--tags .hero p,
+.page--tags-list .hero h1,
+.page--tags-list .hero p,
+body.tags .hero h1,
+body.tags .hero p,
+body.tags-list .hero h1,
+body.tags-list .hero p {
+  display: none !important;
+}
