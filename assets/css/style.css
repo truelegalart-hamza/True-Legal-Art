@@ -2456,6 +2456,7 @@ body.tags-list .hero p {
   display: none !important;
 }
 
+
 /* Mobile responsiveness fixes (safe for touch scrolling) */
 @media (max-width: 768px) {
   body {
